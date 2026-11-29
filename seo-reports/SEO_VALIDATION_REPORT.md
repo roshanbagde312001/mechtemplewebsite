@@ -1,41 +1,41 @@
 # SEO Validation Report
 
-Every check on every page, with the evidence it was decided on. Audited `http://localhost:4173` at 2026-11-26T05:24:25.058Z.
+Every check on every page, with the evidence it was decided on. Audited `http://localhost:4173` at 2026-11-29T05:03:07.877Z.
 
 ## Check matrix
 
 | ID | Check | PASS | FAIL | WARNING | N/A | NOT VERIFIED |
 | --- | --- | --- | --- | --- | --- | --- |
-| P1 | HTTP status 200 | 27 | 0 | 0 | 0 | 0 |
-| P2 | Indexable (no noindex in meta or X-Robots-Tag) | 27 | 0 | 0 | 0 | 0 |
-| P3 | Title present (30-65 chars) | 27 | 0 | 0 | 0 | 0 |
-| P4 | Title unique | 27 | 0 | 0 | 0 | 0 |
-| P5 | Meta description present (70-160 chars) | 27 | 0 | 0 | 0 | 0 |
-| P6 | Meta description unique | 27 | 0 | 0 | 0 | 0 |
-| P7 | H1 present in served HTML | 27 | 0 | 0 | 0 | 0 |
-| P8 | Exactly one H1 | 27 | 0 | 0 | 0 | 0 |
-| P9 | Heading hierarchy (starts at H1, no skipped levels) | 27 | 0 | 0 | 0 | 0 |
-| P9b | Heading text has real word spacing (no "wordsRunTogether") | 27 | 0 | 0 | 0 | 0 |
-| P10 | Canonical present, absolute, HTTPS, canonical origin | 27 | 0 | 0 | 0 | 0 |
-| P11 | Canonical is self-referencing and resolves 200 | 27 | 0 | 0 | 0 | 0 |
-| P12 | Included in sitemap.xml | 27 | 0 | 0 | 0 | 0 |
-| P13 | Robots meta allows indexing and following | 27 | 0 | 0 | 0 | 0 |
-| P14 | Has crawlable internal links (<a href>) | 27 | 0 | 0 | 0 | 0 |
-| P15 | No broken internal links | 27 | 0 | 0 | 0 | 0 |
-| P15b | Internal links point at final URLs (no redirects) | 27 | 0 | 0 | 0 | 0 |
-| P16 | Every image has an alt attribute | 27 | 0 | 0 | 0 | 0 |
-| P17 | Images load (200) | 27 | 0 | 0 | 0 | 0 |
-| P18 | Open Graph and Twitter metadata complete | 27 | 0 | 0 | 0 | 0 |
-| P19 | Structured data valid JSON-LD, connected @ids, matches visible content | 27 | 0 | 0 | 0 | 0 |
-| P19b | Rich result eligibility (Google Rich Results Test) | 0 | 0 | 0 | 0 | 27 |
-| P20 | Visible breadcrumbs plus BreadcrumbList | 26 | 0 | 0 | 1 | 0 |
-| P21 | Mobile viewport meta | 27 | 0 | 0 | 0 | 0 |
-| P22 | HTTPS only (no http:// resources or links) | 27 | 0 | 0 | 0 | 0 |
-| P23 | Served without redirect | 27 | 0 | 0 | 0 | 0 |
-| P24 | Not an orphan (linked from another page) | 27 | 0 | 0 | 0 | 0 |
-| P25 | Social image returns 200 on canonical origin (1200x630) | 27 | 0 | 0 | 0 | 0 |
-| P26 | <html lang> set | 27 | 0 | 0 | 0 | 0 |
-| P27 | Body content present without JavaScript (prerendered) | 27 | 0 | 0 | 0 | 0 |
+| P1 | HTTP status 200 | 33 | 0 | 0 | 0 | 0 |
+| P2 | Indexable (no noindex in meta or X-Robots-Tag) | 33 | 0 | 0 | 0 | 0 |
+| P3 | Title present (30-65 chars) | 33 | 0 | 0 | 0 | 0 |
+| P4 | Title unique | 33 | 0 | 0 | 0 | 0 |
+| P5 | Meta description present (70-160 chars) | 33 | 0 | 0 | 0 | 0 |
+| P6 | Meta description unique | 33 | 0 | 0 | 0 | 0 |
+| P7 | H1 present in served HTML | 33 | 0 | 0 | 0 | 0 |
+| P8 | Exactly one H1 | 33 | 0 | 0 | 0 | 0 |
+| P9 | Heading hierarchy (starts at H1, no skipped levels) | 33 | 0 | 0 | 0 | 0 |
+| P9b | Heading text has real word spacing (no "wordsRunTogether") | 33 | 0 | 0 | 0 | 0 |
+| P10 | Canonical present, absolute, HTTPS, canonical origin | 33 | 0 | 0 | 0 | 0 |
+| P11 | Canonical is self-referencing and resolves 200 | 33 | 0 | 0 | 0 | 0 |
+| P12 | Included in sitemap.xml | 33 | 0 | 0 | 0 | 0 |
+| P13 | Robots meta allows indexing and following | 33 | 0 | 0 | 0 | 0 |
+| P14 | Has crawlable internal links (<a href>) | 33 | 0 | 0 | 0 | 0 |
+| P15 | No broken internal links | 33 | 0 | 0 | 0 | 0 |
+| P15b | Internal links point at final URLs (no redirects) | 33 | 0 | 0 | 0 | 0 |
+| P16 | Every image has an alt attribute | 33 | 0 | 0 | 0 | 0 |
+| P17 | Images load (200) | 33 | 0 | 0 | 0 | 0 |
+| P18 | Open Graph and Twitter metadata complete | 33 | 0 | 0 | 0 | 0 |
+| P19 | Structured data valid JSON-LD, connected @ids, matches visible content | 33 | 0 | 0 | 0 | 0 |
+| P19b | Rich result eligibility (Google Rich Results Test) | 0 | 0 | 0 | 0 | 33 |
+| P20 | Visible breadcrumbs plus BreadcrumbList | 32 | 0 | 0 | 1 | 0 |
+| P21 | Mobile viewport meta | 33 | 0 | 0 | 0 | 0 |
+| P22 | HTTPS only (no http:// resources or links) | 33 | 0 | 0 | 0 | 0 |
+| P23 | Served without redirect | 33 | 0 | 0 | 0 | 0 |
+| P24 | Not an orphan (linked from another page) | 33 | 0 | 0 | 0 | 0 |
+| P25 | Social image returns 200 on canonical origin (1200x630) | 33 | 0 | 0 | 0 | 0 |
+| P26 | <html lang> set | 33 | 0 | 0 | 0 | 0 |
+| P27 | Body content present without JavaScript (prerendered) | 33 | 0 | 0 | 0 | 0 |
 
 ## https://www.primptech.com/
 
@@ -102,7 +102,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 5338 characters of text in served HTML |
@@ -125,7 +125,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/website-development, canonical https://www.primptech.com/services/website-development |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 56 internal links, 23 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 57 internal links, 24 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -137,10 +137,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-website-development.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 5950 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 6506 characters of text in served HTML |
 
 ## https://www.primptech.com/services/web-application-development
 
@@ -160,7 +160,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/web-application-development, canonical https://www.primptech.com/services/web-application-development |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 59 internal links, 24 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 62 internal links, 27 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -172,10 +172,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-web-application-development.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 4909 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 6551 characters of text in served HTML |
 
 ## https://www.primptech.com/services/custom-software-development
 
@@ -195,7 +195,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/custom-software-development, canonical https://www.primptech.com/services/custom-software-development |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 60 internal links, 24 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 61 internal links, 25 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -207,10 +207,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-custom-software-development.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 6116 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 6657 characters of text in served HTML |
 
 ## https://www.primptech.com/services/artificial-intelligence-development
 
@@ -230,7 +230,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/artificial-intelligence-development, canonical https://www.primptech.com/services/artificial-intelligence-development |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 57 internal links, 23 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 59 internal links, 25 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -242,10 +242,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-artificial-intelligence-development.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 6617 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 7739 characters of text in served HTML |
 
 ## https://www.primptech.com/services/machine-learning-solutions
 
@@ -265,7 +265,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/machine-learning-solutions, canonical https://www.primptech.com/services/machine-learning-solutions |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 54 internal links, 22 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 56 internal links, 24 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -277,10 +277,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-machine-learning-solutions.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 5451 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 6573 characters of text in served HTML |
 
 ## https://www.primptech.com/services/intelligent-process-automation
 
@@ -300,7 +300,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/intelligent-process-automation, canonical https://www.primptech.com/services/intelligent-process-automation |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 57 internal links, 25 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 58 internal links, 26 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -312,10 +312,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-intelligent-process-automation.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 6530 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 7108 characters of text in served HTML |
 
 ## https://www.primptech.com/services/data-engineering-and-analytics
 
@@ -405,7 +405,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/api-development-and-integration, canonical https://www.primptech.com/services/api-development-and-integration |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 57 internal links, 26 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 58 internal links, 27 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -417,10 +417,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 6 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 7 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-api-development-and-integration.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 5347 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 5891 characters of text in served HTML |
 
 ## https://www.primptech.com/services/cloud-deployment-and-infrastructure
 
@@ -440,7 +440,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/cloud-deployment-and-infrastructure, canonical https://www.primptech.com/services/cloud-deployment-and-infrastructure |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 53 internal links, 23 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 56 internal links, 26 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -452,10 +452,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 3 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 6 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-cloud-deployment-and-infrastructure.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 4195 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 5852 characters of text in served HTML |
 
 ## https://www.primptech.com/services/ui-ux-and-digital-product-design
 
@@ -475,7 +475,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/ui-ux-and-digital-product-design, canonical https://www.primptech.com/services/ui-ux-and-digital-product-design |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 55 internal links, 22 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 57 internal links, 24 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -487,10 +487,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 6 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 8 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-ui-ux-and-digital-product-design.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 4253 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 5319 characters of text in served HTML |
 
 ## https://www.primptech.com/services/consulting-and-digital-transformation
 
@@ -510,7 +510,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/consulting-and-digital-transformation, canonical https://www.primptech.com/services/consulting-and-digital-transformation |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 57 internal links, 23 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 58 internal links, 24 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -522,10 +522,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 5 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-consulting-and-digital-transformation.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 4982 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 5523 characters of text in served HTML |
 
 ## https://www.primptech.com/services/saas-application-development
 
@@ -545,7 +545,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/services/saas-application-development, canonical https://www.primptech.com/services/saas-application-development |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 55 internal links, 21 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 56 internal links, 22 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 4 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -557,10 +557,10 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 5 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/services-saas-application-development.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 5605 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 6196 characters of text in served HTML |
 
 ## https://www.primptech.com/solutions
 
@@ -592,7 +592,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/solutions.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 4764 characters of text in served HTML |
@@ -627,7 +627,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/industries.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 2439 characters of text in served HTML |
@@ -662,7 +662,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/work.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 2289 characters of text in served HTML |
@@ -697,7 +697,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/process.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 3939 characters of text in served HTML |
@@ -732,7 +732,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/about.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 6738 characters of text in served HTML |
@@ -767,7 +767,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/careers.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 2387 characters of text in served HTML |
@@ -802,7 +802,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/contact.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 3118 characters of text in served HTML |
@@ -837,7 +837,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/home.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 3004 characters of text in served HTML |
@@ -860,7 +860,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/resources, canonical https://www.primptech.com/resources |
 | P12 | Included in sitemap.xml | PASS | listed |
 | P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
-| P14 | Has crawlable internal links (<a href>) | PASS | 45 internal links, 20 unique |
+| P14 | Has crawlable internal links (<a href>) | PASS | 51 internal links, 26 unique |
 | P15 | No broken internal links | PASS | all 200 |
 | P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
 | P16 | Every image has an alt attribute | PASS | 3 images, 0 without alt, 0 empty alt outside decorative containers |
@@ -872,10 +872,220 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 2334 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 5768 characters of text in served HTML |
+
+## https://www.primptech.com/resources/ai-automation-for-small-businesses
+
+| ID | Check | Status | Evidence |
+| --- | --- | --- | --- |
+| P1 | HTTP status 200 | PASS | HTTP 200 |
+| P2 | Indexable (no noindex in meta or X-Robots-Tag) | PASS | meta robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" |
+| P3 | Title present (30-65 chars) | PASS | 62 chars: AI Automation for Small Businesses: Where to Start \| PrimpTech |
+| P4 | Title unique | PASS | unique |
+| P5 | Meta description present (70-160 chars) | PASS | 158 chars |
+| P6 | Meta description unique | PASS | unique |
+| P7 | H1 present in served HTML | PASS | AI automation for small businesses: where it helps and how to start |
+| P8 | Exactly one H1 | PASS | 1 H1 |
+| P9 | Heading hierarchy (starts at H1, no skipped levels) | PASS | 14 headings in order |
+| P9b | Heading text has real word spacing (no "wordsRunTogether") | PASS | ok |
+| P10 | Canonical present, absolute, HTTPS, canonical origin | PASS | https://www.primptech.com/resources/ai-automation-for-small-businesses |
+| P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/resources/ai-automation-for-small-businesses, canonical https://www.primptech.com/resources/ai-automation-for-small-businesses |
+| P12 | Included in sitemap.xml | PASS | listed |
+| P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
+| P14 | Has crawlable internal links (<a href>) | PASS | 51 internal links, 19 unique |
+| P15 | No broken internal links | PASS | all 200 |
+| P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
+| P16 | Every image has an alt attribute | PASS | 3 images, 0 without alt, 0 empty alt outside decorative containers |
+| P17 | Images load (200) | PASS | 2 unique images OK |
+| P18 | Open Graph and Twitter metadata complete | PASS | og:url https://www.primptech.com/resources/ai-automation-for-small-businesses |
+| P19 | Structured data valid JSON-LD, connected @ids, matches visible content | PASS | Organization, Person, WebSite, ProfessionalService, WebPage, BreadcrumbList, Article, FAQPage |
+| P19b | Rich result eligibility (Google Rich Results Test) | NOT VERIFIED | Requires Google's Rich Results Test / Search Console; this audit validates JSON syntax, @id graph and content parity only |
+| P20 | Visible breadcrumbs plus BreadcrumbList | PASS | nav=true, schema=true |
+| P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
+| P22 | HTTPS only (no http:// resources or links) | PASS | none |
+| P23 | Served without redirect | PASS | HTTP 200 |
+| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-ai-automation-for-small-businesses.jpg |
+| P26 | <html lang> set | PASS | present |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 6864 characters of text in served HTML |
+
+## https://www.primptech.com/resources/saas-application-development-explained
+
+| ID | Check | Status | Evidence |
+| --- | --- | --- | --- |
+| P1 | HTTP status 200 | PASS | HTTP 200 |
+| P2 | Indexable (no noindex in meta or X-Robots-Tag) | PASS | meta robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" |
+| P3 | Title present (30-65 chars) | PASS | 50 chars: SaaS Application Development Explained \| PrimpTech |
+| P4 | Title unique | PASS | unique |
+| P5 | Meta description present (70-160 chars) | PASS | 159 chars |
+| P6 | Meta description unique | PASS | unique |
+| P7 | H1 present in served HTML | PASS | SaaS application development explained: architecture, MVP and launch |
+| P8 | Exactly one H1 | PASS | 1 H1 |
+| P9 | Heading hierarchy (starts at H1, no skipped levels) | PASS | 16 headings in order |
+| P9b | Heading text has real word spacing (no "wordsRunTogether") | PASS | ok |
+| P10 | Canonical present, absolute, HTTPS, canonical origin | PASS | https://www.primptech.com/resources/saas-application-development-explained |
+| P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/resources/saas-application-development-explained, canonical https://www.primptech.com/resources/saas-application-development-explained |
+| P12 | Included in sitemap.xml | PASS | listed |
+| P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
+| P14 | Has crawlable internal links (<a href>) | PASS | 51 internal links, 20 unique |
+| P15 | No broken internal links | PASS | all 200 |
+| P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
+| P16 | Every image has an alt attribute | PASS | 3 images, 0 without alt, 0 empty alt outside decorative containers |
+| P17 | Images load (200) | PASS | 2 unique images OK |
+| P18 | Open Graph and Twitter metadata complete | PASS | og:url https://www.primptech.com/resources/saas-application-development-explained |
+| P19 | Structured data valid JSON-LD, connected @ids, matches visible content | PASS | Organization, Person, WebSite, ProfessionalService, WebPage, BreadcrumbList, Article, FAQPage |
+| P19b | Rich result eligibility (Google Rich Results Test) | NOT VERIFIED | Requires Google's Rich Results Test / Search Console; this audit validates JSON syntax, @id graph and content parity only |
+| P20 | Visible breadcrumbs plus BreadcrumbList | PASS | nav=true, schema=true |
+| P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
+| P22 | HTTPS only (no http:// resources or links) | PASS | none |
+| P23 | Served without redirect | PASS | HTTP 200 |
+| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-saas-application-development-explained.jpg |
+| P26 | <html lang> set | PASS | present |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 7535 characters of text in served HTML |
+
+## https://www.primptech.com/resources/web-application-development-process
+
+| ID | Check | Status | Evidence |
+| --- | --- | --- | --- |
+| P1 | HTTP status 200 | PASS | HTTP 200 |
+| P2 | Indexable (no noindex in meta or X-Robots-Tag) | PASS | meta robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" |
+| P3 | Title present (30-65 chars) | PASS | 57 chars: Web Application Development Process: 7 Stages \| PrimpTech |
+| P4 | Title unique | PASS | unique |
+| P5 | Meta description present (70-160 chars) | PASS | 155 chars |
+| P6 | Meta description unique | PASS | unique |
+| P7 | H1 present in served HTML | PASS | The web application development process, stage by stage |
+| P8 | Exactly one H1 | PASS | 1 H1 |
+| P9 | Heading hierarchy (starts at H1, no skipped levels) | PASS | 19 headings in order |
+| P9b | Heading text has real word spacing (no "wordsRunTogether") | PASS | ok |
+| P10 | Canonical present, absolute, HTTPS, canonical origin | PASS | https://www.primptech.com/resources/web-application-development-process |
+| P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/resources/web-application-development-process, canonical https://www.primptech.com/resources/web-application-development-process |
+| P12 | Included in sitemap.xml | PASS | listed |
+| P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
+| P14 | Has crawlable internal links (<a href>) | PASS | 52 internal links, 20 unique |
+| P15 | No broken internal links | PASS | all 200 |
+| P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
+| P16 | Every image has an alt attribute | PASS | 3 images, 0 without alt, 0 empty alt outside decorative containers |
+| P17 | Images load (200) | PASS | 2 unique images OK |
+| P18 | Open Graph and Twitter metadata complete | PASS | og:url https://www.primptech.com/resources/web-application-development-process |
+| P19 | Structured data valid JSON-LD, connected @ids, matches visible content | PASS | Organization, Person, WebSite, ProfessionalService, WebPage, BreadcrumbList, Article, FAQPage |
+| P19b | Rich result eligibility (Google Rich Results Test) | NOT VERIFIED | Requires Google's Rich Results Test / Search Console; this audit validates JSON syntax, @id graph and content parity only |
+| P20 | Visible breadcrumbs plus BreadcrumbList | PASS | nav=true, schema=true |
+| P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
+| P22 | HTTPS only (no http:// resources or links) | PASS | none |
+| P23 | Served without redirect | PASS | HTTP 200 |
+| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-web-application-development-process.jpg |
+| P26 | <html lang> set | PASS | present |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 7520 characters of text in served HTML |
+
+## https://www.primptech.com/resources/business-website-development-checklist
+
+| ID | Check | Status | Evidence |
+| --- | --- | --- | --- |
+| P1 | HTTP status 200 | PASS | HTTP 200 |
+| P2 | Indexable (no noindex in meta or X-Robots-Tag) | PASS | meta robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" |
+| P3 | Title present (30-65 chars) | PASS | 50 chars: Business Website Development Checklist \| PrimpTech |
+| P4 | Title unique | PASS | unique |
+| P5 | Meta description present (70-160 chars) | PASS | 155 chars |
+| P6 | Meta description unique | PASS | unique |
+| P7 | H1 present in served HTML | PASS | Business website development checklist: plan, build and launch |
+| P8 | Exactly one H1 | PASS | 1 H1 |
+| P9 | Heading hierarchy (starts at H1, no skipped levels) | PASS | 18 headings in order |
+| P9b | Heading text has real word spacing (no "wordsRunTogether") | PASS | ok |
+| P10 | Canonical present, absolute, HTTPS, canonical origin | PASS | https://www.primptech.com/resources/business-website-development-checklist |
+| P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/resources/business-website-development-checklist, canonical https://www.primptech.com/resources/business-website-development-checklist |
+| P12 | Included in sitemap.xml | PASS | listed |
+| P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
+| P14 | Has crawlable internal links (<a href>) | PASS | 49 internal links, 20 unique |
+| P15 | No broken internal links | PASS | all 200 |
+| P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
+| P16 | Every image has an alt attribute | PASS | 3 images, 0 without alt, 0 empty alt outside decorative containers |
+| P17 | Images load (200) | PASS | 2 unique images OK |
+| P18 | Open Graph and Twitter metadata complete | PASS | og:url https://www.primptech.com/resources/business-website-development-checklist |
+| P19 | Structured data valid JSON-LD, connected @ids, matches visible content | PASS | Organization, Person, WebSite, ProfessionalService, WebPage, BreadcrumbList, Article, FAQPage |
+| P19b | Rich result eligibility (Google Rich Results Test) | NOT VERIFIED | Requires Google's Rich Results Test / Search Console; this audit validates JSON syntax, @id graph and content parity only |
+| P20 | Visible breadcrumbs plus BreadcrumbList | PASS | nav=true, schema=true |
+| P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
+| P22 | HTTPS only (no http:// resources or links) | PASS | none |
+| P23 | Served without redirect | PASS | HTTP 200 |
+| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-business-website-development-checklist.jpg |
+| P26 | <html lang> set | PASS | present |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 7475 characters of text in served HTML |
+
+## https://www.primptech.com/resources/ai-integration-in-business-applications
+
+| ID | Check | Status | Evidence |
+| --- | --- | --- | --- |
+| P1 | HTTP status 200 | PASS | HTTP 200 |
+| P2 | Indexable (no noindex in meta or X-Robots-Tag) | PASS | meta robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" |
+| P3 | Title present (30-65 chars) | PASS | 51 chars: AI Integration in Business Applications \| PrimpTech |
+| P4 | Title unique | PASS | unique |
+| P5 | Meta description present (70-160 chars) | PASS | 160 chars |
+| P6 | Meta description unique | PASS | unique |
+| P7 | H1 present in served HTML | PASS | AI integration in business applications: a practical guide |
+| P8 | Exactly one H1 | PASS | 1 H1 |
+| P9 | Heading hierarchy (starts at H1, no skipped levels) | PASS | 16 headings in order |
+| P9b | Heading text has real word spacing (no "wordsRunTogether") | PASS | ok |
+| P10 | Canonical present, absolute, HTTPS, canonical origin | PASS | https://www.primptech.com/resources/ai-integration-in-business-applications |
+| P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/resources/ai-integration-in-business-applications, canonical https://www.primptech.com/resources/ai-integration-in-business-applications |
+| P12 | Included in sitemap.xml | PASS | listed |
+| P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
+| P14 | Has crawlable internal links (<a href>) | PASS | 51 internal links, 19 unique |
+| P15 | No broken internal links | PASS | all 200 |
+| P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
+| P16 | Every image has an alt attribute | PASS | 3 images, 0 without alt, 0 empty alt outside decorative containers |
+| P17 | Images load (200) | PASS | 2 unique images OK |
+| P18 | Open Graph and Twitter metadata complete | PASS | og:url https://www.primptech.com/resources/ai-integration-in-business-applications |
+| P19 | Structured data valid JSON-LD, connected @ids, matches visible content | PASS | Organization, Person, WebSite, ProfessionalService, WebPage, BreadcrumbList, Article, FAQPage |
+| P19b | Rich result eligibility (Google Rich Results Test) | NOT VERIFIED | Requires Google's Rich Results Test / Search Console; this audit validates JSON syntax, @id graph and content parity only |
+| P20 | Visible breadcrumbs plus BreadcrumbList | PASS | nav=true, schema=true |
+| P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
+| P22 | HTTPS only (no http:// resources or links) | PASS | none |
+| P23 | Served without redirect | PASS | HTTP 200 |
+| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-ai-integration-in-business-applications.jpg |
+| P26 | <html lang> set | PASS | present |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 6807 characters of text in served HTML |
+
+## https://www.primptech.com/resources/how-to-choose-a-software-development-company
+
+| ID | Check | Status | Evidence |
+| --- | --- | --- | --- |
+| P1 | HTTP status 200 | PASS | HTTP 200 |
+| P2 | Indexable (no noindex in meta or X-Robots-Tag) | PASS | meta robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" |
+| P3 | Title present (30-65 chars) | PASS | 56 chars: How to Choose a Software Development Company \| PrimpTech |
+| P4 | Title unique | PASS | unique |
+| P5 | Meta description present (70-160 chars) | PASS | 160 chars |
+| P6 | Meta description unique | PASS | unique |
+| P7 | H1 present in served HTML | PASS | How to choose a software development company |
+| P8 | Exactly one H1 | PASS | 1 H1 |
+| P9 | Heading hierarchy (starts at H1, no skipped levels) | PASS | 15 headings in order |
+| P9b | Heading text has real word spacing (no "wordsRunTogether") | PASS | ok |
+| P10 | Canonical present, absolute, HTTPS, canonical origin | PASS | https://www.primptech.com/resources/how-to-choose-a-software-development-company |
+| P11 | Canonical is self-referencing and resolves 200 | PASS | page https://www.primptech.com/resources/how-to-choose-a-software-development-company, canonical https://www.primptech.com/resources/how-to-choose-a-software-development-company |
+| P12 | Included in sitemap.xml | PASS | listed |
+| P13 | Robots meta allows indexing and following | PASS | index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1 |
+| P14 | Has crawlable internal links (<a href>) | PASS | 52 internal links, 20 unique |
+| P15 | No broken internal links | PASS | all 200 |
+| P15b | Internal links point at final URLs (no redirects) | PASS | no redirecting links |
+| P16 | Every image has an alt attribute | PASS | 3 images, 0 without alt, 0 empty alt outside decorative containers |
+| P17 | Images load (200) | PASS | 2 unique images OK |
+| P18 | Open Graph and Twitter metadata complete | PASS | og:url https://www.primptech.com/resources/how-to-choose-a-software-development-company |
+| P19 | Structured data valid JSON-LD, connected @ids, matches visible content | PASS | Organization, Person, WebSite, ProfessionalService, WebPage, BreadcrumbList, Article, FAQPage |
+| P19b | Rich result eligibility (Google Rich Results Test) | NOT VERIFIED | Requires Google's Rich Results Test / Search Console; this audit validates JSON syntax, @id graph and content parity only |
+| P20 | Visible breadcrumbs plus BreadcrumbList | PASS | nav=true, schema=true |
+| P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
+| P22 | HTTPS only (no http:// resources or links) | PASS | none |
+| P23 | Served without redirect | PASS | HTTP 200 |
+| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-how-to-choose-a-software-development-company.jpg |
+| P26 | <html lang> set | PASS | present |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 6939 characters of text in served HTML |
 
 ## https://www.primptech.com/resources/custom-software-vs-off-the-shelf-software
 
@@ -907,7 +1117,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 5 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-custom-software-vs-off-the-shelf-software.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 7409 characters of text in served HTML |
@@ -942,7 +1152,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 5 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-how-to-automate-repetitive-business-processes.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 7251 characters of text in served HTML |
@@ -977,7 +1187,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P21 | Mobile viewport meta | PASS | width=device-width, initial-scale=1, viewport-fit=cover |
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
-| P24 | Not an orphan (linked from another page) | PASS | 26 linking pages |
+| P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/home.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 2720 characters of text in served HTML |

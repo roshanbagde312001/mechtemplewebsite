@@ -5,7 +5,7 @@ import {
 } from '../content';
 import { Link } from '../router';
 import { Pill, pad } from '../ui';
-import { Media, Mosaic, VideoBand } from './media';
+import { Img, Media, Mosaic, VideoBand } from './media';
 import { Block, CtaBand, PageHero } from './Layout';
 
 export function AboutPage() {
@@ -79,7 +79,7 @@ export function AboutPage() {
 
       <Block id="founder" label="Leadership" title="The team behind the work">
         <div className="founder glass" data-rv>
-          <figure className="founder__photo"><img src={FOUNDER.photo} alt={`${FOUNDER.name}, ${FOUNDER.role}`} width={400} height={400} loading="lazy" decoding="async" /></figure>
+          <figure className="founder__photo"><Img sizes="400px" src={FOUNDER.photo} alt={`${FOUNDER.name}, ${FOUNDER.role}`} width={400} height={400} loading="lazy" decoding="async" /></figure>
           <div>
             <p className="label">{FOUNDER.role}</p>
             <h3>{FOUNDER.name}</h3>

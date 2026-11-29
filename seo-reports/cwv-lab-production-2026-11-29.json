@@ -1,0 +1,86 @@
+{
+  "measuredAt": "2026-11-29T04:54:35.673Z",
+  "profile": "mobile, 4x CPU, 1.6 Mbps/150 ms",
+  "results": [
+    {
+      "url": "https://www.primptech.com/",
+      "runs": 3,
+      "lcpMs": 1612,
+      "cls": 0.018,
+      "fcpMs": 1612,
+      "ttfbMs": 143,
+      "tbtMs": 1261,
+      "lcpElement": "span.loader__count",
+      "transferKb": {
+        "Document": 18,
+        "Stylesheet": 13,
+        "Manifest": 1,
+        "Script": 289,
+        "Image": 538,
+        "Font": 110,
+        "Other": 16
+      },
+      "totalKb": 985
+    },
+    {
+      "url": "https://www.primptech.com/contact",
+      "runs": 3,
+      "lcpMs": 2636,
+      "cls": 0.001,
+      "fcpMs": 1080,
+      "ttfbMs": 107,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 7,
+        "Stylesheet": 18,
+        "Manifest": 1,
+        "Script": 118,
+        "Font": 110,
+        "Image": 187,
+        "Other": 16
+      },
+      "totalKb": 456
+    },
+    {
+      "url": "https://www.primptech.com/services/website-development",
+      "runs": 3,
+      "lcpMs": 1532,
+      "cls": 0.001,
+      "fcpMs": 1064,
+      "ttfbMs": 112,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 8,
+        "Script": 118,
+        "Stylesheet": 18,
+        "Manifest": 1,
+        "Image": 132,
+        "Font": 110,
+        "Other": 16
+      },
+      "totalKb": 403
+    },
+    {
+      "url": "https://www.primptech.com/resources/custom-software-vs-off-the-shelf-software",
+      "runs": 3,
+      "lcpMs": 2332,
+      "cls": 0.003,
+      "fcpMs": 1060,
+      "ttfbMs": 119,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 8,
+        "Stylesheet": 19,
+        "Manifest": 1,
+        "Script": 117,
+        "Font": 110,
+        "Image": 171,
+        "Other": 16
+      },
+      "totalKb": 443
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import { SiteFooter, SiteHeader, SiteMenu } from '../chrome';
 import { createParticles } from '../particles';
 import { Link } from '../router';
 import { Pill, Rise } from '../ui';
-import { LazyVideo, useParallax, type VideoSource } from './media';
+import { Img, LazyVideo, useParallax, type VideoSource } from './media';
 import './pages.css';
 
 export function PageLayout({ path, children }: { path: string; children: React.ReactNode }) {
@@ -89,7 +89,7 @@ export function PageHero({ crumbs, label, title, intro, image, video, children }
       {(image || video) && (
         <div className="page-hero__bg" aria-hidden="true">
           <div className="page-hero__media" data-parallax>
-            {video ? <LazyVideo video={video} eager /> : <img src={image} alt={altFor(image ?? '')} fetchPriority="high" />}
+            {video ? <LazyVideo video={video} eager /> : <Img src={image ?? ''} alt={altFor(image ?? '')} sizes="100vw" fetchPriority="high" />}
           </div>
         </div>
       )}

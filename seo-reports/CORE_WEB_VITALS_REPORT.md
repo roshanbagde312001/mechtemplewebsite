@@ -8,7 +8,7 @@ Lighthouse itself was not run: it would have needed downloading an npm package, 
 
 Thresholds (good): LCP ≤ 2.5 s, CLS ≤ 0.1, INP ≤ 200 ms.
 
-## Results
+## Phase 2 results (26 November 2026)
 
 | Page | Before (production, 26 Nov) | After (local build) | Change |
 | --- | --- | --- | --- |
@@ -19,7 +19,28 @@ Thresholds (good): LCP ≤ 2.5 s, CLS ≤ 0.1, INP ≤ 200 ms.
 
 Production TTFB was ~55 ms (Vercel edge) against ~3 ms locally, so small LCP differences between the columns are not meaningful; the CLS and byte changes are.
 
-## Changes made
+## Phase 3 (29 November 2026): fonts and photos
+
+Same method, median of 3 runs. Raw data: `cwv-lab-production-2026-11-29.json` (production, which is phase 2) and `cwv-lab-local-2026-11-29.json` (local build with phase 3).
+
+| Page | Production (phase 2) | Local build (phase 3) | Image bytes |
+| --- | --- | --- | --- |
+| Home `/` | LCP 1.61 s · CLS 0.018 · TBT 1.26 s · 985 KB | LCP 0.92 s · CLS 0 · TBT 0.88 s · 715 KB | 538 → 316 KB |
+| `/contact` | LCP **2.64 s** (needs improvement) · CLS 0.001 · 456 KB | LCP 1.63 s · CLS 0.001 · 379 KB | 187 → 121 KB |
+| `/services/website-development` | LCP 1.53 s · CLS 0.001 · 403 KB | LCP 1.33 s · CLS 0.001 · 365 KB | 132 → 106 KB |
+| `/resources/custom-software-vs-off-the-shelf-software` | LCP 2.33 s · CLS 0.003 · 443 KB | LCP 1.59 s · CLS 0.003 · 379 KB | 171 → 120 KB |
+
+Production TTFB was ~110–140 ms against ~3 ms locally, so part of the LCP difference is the server, not the changes. The byte reductions are directly caused by the changes. Verify with `npx tsx scripts/cwv-lab.ts https://www.primptech.com/contact` after deploying.
+
+| Problem | Fix | Files |
+| --- | --- | --- |
+| Fonts came from `fonts.googleapis.com` + `fonts.gstatic.com`: a render-blocking third-party stylesheet and two extra connections before text could render | Self-hosted the same variable fonts (Latin and Latin Extended subsets, including ₹), `font-display: swap`, Latin files preloaded; 30-day cache header | `public/fonts/`, `src/index.css`, `index.html`, `vercel.json` |
+| Photos served only as JPEG, at full size on phones | WebP copies of all 46 photos (30–65% smaller) plus 800 px versions of photos wider than 1000 px, served through `<picture>` with the JPEG as fallback; `sizes` set per layout | `scripts/generate-webp.py` (re-run after adding photos), `src/site/webp-manifest.ts` (generated), `<Img>` in `src/site/pages/media.tsx`, used in `Layout.tsx`, `ServicePages.tsx`, `CompanyPages.tsx`, `Site.tsx`; `picture { display: contents }` in `src/index.css` |
+| Home hero WebP only at 1200 px | 800 / 1200 / 2400 px WebP set | `src/site/Site.tsx` |
+
+Design is unchanged: same fonts and photos, same quality to the eye (WebP quality 78), same layout. Verified with side-by-side screenshots against production (mobile and desktop), and the 3D scene still renders.
+
+## Phase 2 changes
 
 | Problem | Fix | Files |
 | --- | --- | --- |
@@ -37,6 +58,6 @@ Production TTFB was ~55 ms (Vercel edge) against ~3 ms locally, so small LCP dif
 ## Recommended next steps (not done; trade-offs need your review)
 
 1. **Compress the desktop 3D model** without simplifying it: `npx @gltf-transform/cli optimize in.glb out.glb --compress meshopt --texture-compress webp` (no `--simplify`), then compare visually. This can cut its size several times over.
-2. **Contact page LCP (2.4 s lab)**: give page-hero photos WebP variants at ~800 px for phones, as was done for the home hero.
-3. **Self-host the two Google Fonts** (Archivo, Space Grotesk; ~110 KB) to remove the render-blocking third-party stylesheet request.
+2. ~~Contact page LCP: WebP page-hero photos~~ (done in phase 3).
+3. ~~Self-host the two Google Fonts~~ (done in phase 3).
 4. **Home TBT**: defer starting the particle and 3D loops until after first input or idle time; check INP in Search Console field data once available.

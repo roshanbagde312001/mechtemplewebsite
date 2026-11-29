@@ -3,6 +3,7 @@
 // for reduced motion, data saver and slow connections.
 import React, { useEffect, useRef } from 'react';
 import { altFor } from '../content';
+import { WEBP } from '../webp-manifest';
 
 export type VideoSource = { src: string; poster: string };
 
@@ -15,6 +16,25 @@ export const canPlayVideo = () => {
   if (connection?.saveData) return false;
   return !/(^|-)(2g|3g)$/.test(connection?.effectiveType ?? '');
 };
+
+type ImgProps = React.ImgHTMLAttributes<HTMLImageElement> & { src: string };
+/**
+ * <img> that serves the WebP variants made by scripts/generate-webp.py, with the JPEG as fallback.
+ * The <picture> wrapper is `display: contents` (index.css), so existing `.x img` styles keep working.
+ * `sizes` describes the rendered width; the default fits full-width-on-phone layouts.
+ */
+export function Img({ src, sizes = '(max-width: 760px) 100vw, 50vw', ...rest }: ImgProps) {
+  const entry = WEBP[src];
+  if (!entry) return <img src={src} {...rest} />;
+  const base = src.replace(/\.jpe?g$/, '');
+  const srcSet = entry.small ? `${base}-800.webp 800w, ${base}.webp ${entry.w}w` : `${base}.webp ${entry.w}w`;
+  return (
+    <picture>
+      <source type="image/webp" srcSet={srcSet} sizes={sizes} />
+      <img src={src} {...rest} />
+    </picture>
+  );
+}
 
 /** Muted, looping background video. `eager` starts immediately (page heroes); otherwise it waits until near view. */
 export function LazyVideo({ video, className = '', eager = false }: { video: VideoSource; className?: string; eager?: boolean }) {
@@ -48,7 +68,7 @@ export function LazyVideo({ video, className = '', eager = false }: { video: Vid
 export function Media({ src, alt, ratio, className = '', parallax = false, children }: { src: string; alt?: string; ratio?: string; className?: string; parallax?: boolean; children?: React.ReactNode }) {
   return (
     <figure className={`media ${className}`} style={ratio ? { aspectRatio: ratio } : undefined} data-rv>
-      <img src={src} alt={alt ?? altFor(src)} loading="lazy" decoding="async" data-parallax={parallax ? '' : undefined} />
+      <Img src={src} alt={alt ?? altFor(src)} loading="lazy" decoding="async" data-parallax={parallax ? '' : undefined} />
       {children}
     </figure>
   );
@@ -95,7 +115,8 @@ export function useParallax(scope: React.RefObject<HTMLElement | null>, key: str
       frame = 0;
       const vh = window.innerHeight;
       root.querySelectorAll<HTMLElement>('[data-parallax]').forEach((el) => {
-        const box = (el.parentElement ?? el).getBoundingClientRect();
+        const parent = el.parentElement?.tagName === 'PICTURE' ? el.parentElement.parentElement : el.parentElement; // <picture> has no box
+        const box = (parent ?? el).getBoundingClientRect();
         if (box.bottom < -100 || box.top > vh + 100) return;
         const progress = (box.top + box.height / 2 - vh / 2) / vh; // -1..1 around the viewport centre
         el.style.transform = `translate3d(0, ${(progress * -8).toFixed(2)}%, 0) scale(1.12)`;

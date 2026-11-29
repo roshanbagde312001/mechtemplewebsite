@@ -1,0 +1,232 @@
+{
+"/assets/capabilities/cap-ai.jpg": {
+"h": 801,
+"small": true,
+"w": 1200
+},
+"/assets/capabilities/cap-apps.jpg": {
+"h": 900,
+"small": true,
+"w": 1200
+},
+"/assets/capabilities/cap-automation.jpg": {
+"h": 800,
+"small": true,
+"w": 1200
+},
+"/assets/capabilities/cap-cloud.jpg": {
+"h": 801,
+"small": true,
+"w": 1200
+},
+"/assets/capabilities/cap-consulting.jpg": {
+"h": 801,
+"small": true,
+"w": 1200
+},
+"/assets/capabilities/cap-data.jpg": {
+"h": 800,
+"small": true,
+"w": 1200
+},
+"/assets/capabilities/cap-integration.jpg": {
+"h": 800,
+"small": true,
+"w": 1200
+},
+"/assets/capabilities/cap-software.jpg": {
+"h": 797,
+"small": true,
+"w": 1200
+},
+"/assets/hero/hero-circuit.jpg": {
+"h": 1587,
+"small": true,
+"w": 2400
+},
+"/assets/posters/fig-01.jpg": {
+"h": 1000,
+"small": true,
+"w": 1600
+},
+"/assets/posters/fig-02.jpg": {
+"h": 1000,
+"small": true,
+"w": 1600
+},
+"/assets/solutions/sol-assistant.jpg": {
+"h": 801,
+"small": true,
+"w": 1200
+},
+"/assets/solutions/sol-business.jpg": {
+"h": 800,
+"small": true,
+"w": 1200
+},
+"/assets/solutions/sol-crm.jpg": {
+"h": 800,
+"small": true,
+"w": 1200
+},
+"/assets/solutions/sol-ecommerce.jpg": {
+"h": 800,
+"small": true,
+"w": 1200
+},
+"/assets/solutions/sol-leads.jpg": {
+"h": 800,
+"small": true,
+"w": 1200
+},
+"/assets/solutions/sol-saas.jpg": {
+"h": 801,
+"small": true,
+"w": 1200
+},
+"/assets/solutions/sol-workflow.jpg": {
+"h": 800,
+"small": true,
+"w": 1200
+},
+"/assets/stock/industry-ecommerce.jpg": {
+"h": 600,
+"small": false,
+"w": 900
+},
+"/assets/stock/industry-education.jpg": {
+"h": 600,
+"small": false,
+"w": 900
+},
+"/assets/stock/industry-finance.jpg": {
+"h": 600,
+"small": false,
+"w": 900
+},
+"/assets/stock/industry-healthcare.jpg": {
+"h": 1350,
+"small": false,
+"w": 900
+},
+"/assets/stock/industry-manufacturing.jpg": {
+"h": 675,
+"small": false,
+"w": 900
+},
+"/assets/stock/industry-realestate.jpg": {
+"h": 579,
+"small": false,
+"w": 900
+},
+"/assets/stock/industry-retail.jpg": {
+"h": 600,
+"small": false,
+"w": 900
+},
+"/assets/stock/industry-services.jpg": {
+"h": 600,
+"small": false,
+"w": 900
+},
+"/assets/stock/industry-startups.jpg": {
+"h": 622,
+"small": false,
+"w": 900
+},
+"/assets/stock/project-citytwin.jpg": {
+"h": 933,
+"small": true,
+"w": 1400
+},
+"/assets/stock/project-edupilot.jpg": {
+"h": 1750,
+"small": true,
+"w": 1400
+},
+"/assets/stock/project-salonsphere.jpg": {
+"h": 1050,
+"small": true,
+"w": 1400
+},
+"/assets/stock/reel-code.jpg": {
+"h": 720,
+"small": true,
+"w": 1280
+},
+"/assets/stock/reel-servers.jpg": {
+"h": 720,
+"small": true,
+"w": 1280
+},
+"/assets/stock/reel-traffic.jpg": {
+"h": 720,
+"small": true,
+"w": 1280
+},
+"/assets/stock/stage-automation.jpg": {
+"h": 427,
+"small": false,
+"w": 640
+},
+"/assets/stock/stage-deployment.jpg": {
+"h": 427,
+"small": false,
+"w": 640
+},
+"/assets/stock/stage-design.jpg": {
+"h": 427,
+"small": false,
+"w": 640
+},
+"/assets/stock/stage-development.jpg": {
+"h": 427,
+"small": false,
+"w": 640
+},
+"/assets/stock/stage-discovery.jpg": {
+"h": 427,
+"small": false,
+"w": 640
+},
+"/assets/stock/stage-strategy.jpg": {
+"h": 427,
+"small": false,
+"w": 640
+},
+"/assets/stock/stage-support.jpg": {
+"h": 960,
+"small": false,
+"w": 640
+},
+"/assets/stock/stage-testing.jpg": {
+"h": 427,
+"small": false,
+"w": 640
+},
+"/assets/team/sanket-sonone.jpg": {
+"h": 400,
+"small": false,
+"w": 400
+},
+"/assets/video/data.jpg": {
+"h": 720,
+"small": true,
+"w": 1280
+},
+"/assets/video/group.jpg": {
+"h": 720,
+"small": true,
+"w": 1280
+},
+"/assets/video/meeting.jpg": {
+"h": 720,
+"small": true,
+"w": 1280
+},
+"/assets/video/team.jpg": {
+"h": 720,
+"small": true,
+"w": 1280
+}
+}

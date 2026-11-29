@@ -1,0 +1,86 @@
+{
+  "measuredAt": "2026-11-29T04:57:08.097Z",
+  "profile": "mobile, 4x CPU, 1.6 Mbps/150 ms",
+  "results": [
+    {
+      "url": "http://localhost:4173/",
+      "runs": 3,
+      "lcpMs": 916,
+      "cls": 0,
+      "fcpMs": 916,
+      "ttfbMs": 3,
+      "tbtMs": 882,
+      "lcpElement": "span.loader__count",
+      "transferKb": {
+        "Document": 14,
+        "Script": 247,
+        "Stylesheet": 10,
+        "Font": 111,
+        "Manifest": 1,
+        "Image": 316,
+        "Other": 17
+      },
+      "totalKb": 715
+    },
+    {
+      "url": "http://localhost:4173/contact",
+      "runs": 3,
+      "lcpMs": 1628,
+      "cls": 0.001,
+      "fcpMs": 788,
+      "ttfbMs": 3,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 5,
+        "Stylesheet": 15,
+        "Script": 110,
+        "Font": 111,
+        "Manifest": 1,
+        "Image": 121,
+        "Other": 17
+      },
+      "totalKb": 379
+    },
+    {
+      "url": "http://localhost:4173/services/website-development",
+      "runs": 3,
+      "lcpMs": 1328,
+      "cls": 0.001,
+      "fcpMs": 812,
+      "ttfbMs": 4,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 7,
+        "Stylesheet": 15,
+        "Script": 110,
+        "Font": 111,
+        "Manifest": 1,
+        "Image": 106,
+        "Other": 17
+      },
+      "totalKb": 365
+    },
+    {
+      "url": "http://localhost:4173/resources/custom-software-vs-off-the-shelf-software",
+      "runs": 3,
+      "lcpMs": 1588,
+      "cls": 0.003,
+      "fcpMs": 816,
+      "ttfbMs": 4,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 7,
+        "Stylesheet": 15,
+        "Script": 110,
+        "Font": 111,
+        "Manifest": 1,
+        "Image": 120,
+        "Other": 17
+      },
+      "totalKb": 379
+    }
+  ]
+}

@@ -15,12 +15,15 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 /** "26 November 2026" from "2026-11-26" (no locale APIs, so prerendered and hydrated output always match). */
 const formatDate = (iso: string) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
 
-/** Paragraph text with [anchor](/path) internal links turned into real links. */
+/** Paragraph text with [anchor](/path) internal links and [anchor](https://…) cited sources turned into real links. */
 function RichText({ text }: { text: string }) {
   const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
   return <>{parts.map((part, i) => {
     const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-    return match ? <Link key={i} to={match[2]}>{match[1]}</Link> : <React.Fragment key={i}>{part}</React.Fragment>;
+    if (!match) return <React.Fragment key={i}>{part}</React.Fragment>;
+    return /^https?:\/\//.test(match[2])
+      ? <a key={i} href={match[2]} rel="noopener" target="_blank">{match[1]}</a>
+      : <Link key={i} to={match[2]}>{match[1]}</Link>;
   })}</>;
 }
 

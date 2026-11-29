@@ -1,8 +1,62 @@
 # SEO Final Report: primptech.com
 
-Phase 2, 26 November 2026. Rollback point: git tag `seo-rollback-2026-11-26` (the deployed commit `3009e9e`).
+## Phase 3, 29 November 2026
 
-## Result
+Rollback point: git tag `seo-rollback-2026-11-29` (commit `65f5b68`, the phase-2 code that is live now).
+
+### Starting point (verified, not assumed)
+
+`npm run seo:audit:live` on 29 November: production already runs phase 2 (27 pages, 809 PASS, 0 FAIL, 1 WARNING). The warning is Vercel's two-hop `http://primptech.com` redirect (http → https → www), which can't be changed in the repository. The technical SEO work from phases 1–2 was therefore complete and live. This phase worked through the open items in `REMAINING_ACTIONS.md` that could be done in code without business input.
+
+### Result
+
+| Measure | Production (phase 2) | Local build (phase 3) |
+| --- | --- | --- |
+| Pages | 27 | 33 (+6 guides) |
+| Automated checks | 809 PASS · 0 FAIL · 1 WARNING | 980 PASS · 0 FAIL · 0 WARNING |
+| Orphan pages / broken internal links / pages deeper than 3 clicks | 0 / 0 / 0 | 0 / 0 / 0 |
+| Lab LCP on `/contact` (mobile) | 2.64 s (needs improvement) | 1.63 s |
+| Home page transfer (mobile, lab) | 985 KB | 715 KB |
+| Third-party requests before first render | 2 (Google Fonts) | 0 |
+
+### Changes
+
+| What was wrong | What changed | Files | Benefit | How tested | Status |
+| --- | --- | --- | --- | --- | --- |
+| Only 2 of the 10 roadmap guides were published; informational queries around 5 clusters had no page | 6 new guides: AI automation for small businesses, SaaS application development explained, web application development process, business website checklist, AI integration in business applications, how to choose a software development company. Each starts with a direct answer and includes a comparison table or step list, FAQs, related services, and cited sources where it states outside facts | `src/site/resources.ts`, `public/og/resources-*.jpg` (6 share images) | Topical authority, AEO question coverage, GEO-citable content; routes, sitemap dates, Article/FAQPage schema, llms files and service-page links are all generated | Full audit on each page (titles 50–62 chars, descriptions ≤160, schema, links); visual check mobile + desktop | Tested locally |
+| Guide paragraphs could only link internally (external URLs went through the client router) | `[text](https://…)` renders as a normal external link | `src/site/pages/ResourcePages.tsx` | Inline source citations | S29 external links PASS | Tested locally |
+| SaaS guide keyword would collide with the SaaS service page | Guide targets "SaaS application development explained"; the service page keeps the commercial terms | `resources.ts`, `SEO_KEYWORD_MAPPING.csv` | No keyword cannibalisation | Mapping review | Implemented |
+| Fonts loaded from Google: render-blocking third-party CSS and two extra connections | Self-hosted Archivo and Space Grotesk (same variable fonts, Latin + Latin Extended, including ₹), Latin files preloaded, cache header | `public/fonts/`, `src/index.css`, `index.html`, `vercel.json` | Faster first render; no visitor IPs sent to Google before consent | No `googleapis`/`gstatic` in build output; screenshots identical to production | Tested locally |
+| Photos served only as full-size JPEG | WebP for all 46 photos (30–65% smaller) + 800 px versions, via `<picture>` with JPEG fallback | `scripts/generate-webp.py`, `src/site/webp-manifest.ts`, `src/site/pages/media.tsx` (`<Img>`), `Layout.tsx`, `ServicePages.tsx`, `CompanyPages.tsx`, `Site.tsx`, `src/index.css` | LCP and mobile data use (Core Web Vitals) | Lab: contact LCP 2.64 → 1.63 s, home −270 KB; no hydration errors; parallax still works | Tested locally |
+
+### Commands run
+
+| Command | Result |
+| --- | --- |
+| `npm install` | Not re-run: no dependencies added or changed |
+| `npm run lint` | Pass |
+| `npm run build` (inside `seo:test`) | Pass |
+| `npm run seo:test` | 33 pages, 980 PASS, 0 FAIL, 0 WARNING |
+| `npm run seo:audit:live` | 27 pages, 809 PASS, 0 FAIL, 1 WARNING (production = phase 2; phase 3 is not deployed) |
+| `scripts/cwv-lab.ts` | Production vs local, 4 pages × 3 runs (`CORE_WEB_VITALS_REPORT.md`) |
+| Headless Chrome (DevTools protocol, real time) | Production build and `npm run dev`: no console errors or hydration warnings on home, a service, contact, a new guide; reveal animations run; WebGL renders on home; mobile and desktop screenshots match production |
+
+Note: screenshots taken with Chrome's `--virtual-time-budget` showed the inner-page headings as blank locally. That was an artifact of virtual time (the reveal observer never fired), not a site problem. Real-time checks show the headings revealing normally.
+
+### Not done in this phase
+
+- **Website development cost in India** guide: still needs PrimpTech's real price ranges.
+- **Case studies**: still need approved project details.
+- **3D model compression** (19.5 MB): needs a download tool and a visual sign-off, so it is left as a recommendation.
+- Business details (LinkedIn, phone, hours, testimonials), Search Console, GA4 and Google Business Profile: external or business input, unchanged. See `REMAINING_ACTIONS.md`.
+
+---
+
+## Phase 2, 26 November 2026
+
+Rollback point: git tag `seo-rollback-2026-11-26` (the deployed commit `3009e9e`).
+
+### Result
 
 | Measure | Production (deployed phase 1) | Local build (phase 2) |
 | --- | --- | --- |

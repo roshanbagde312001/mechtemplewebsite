@@ -25,8 +25,8 @@ PrimpTech → 13 Services → Solutions they build → Industries they fit → W
 | File | Content | Status |
 | --- | --- | --- |
 | `/llms.txt` | Company facts, markets, all services with definitions, solutions, industries, projects, process, commitments, guides, page index | Generated at build; tested locally |
-| `/llms-full.txt` (new) | Full text of every service (scope, definition, FAQs, comparison tables), general FAQs and both guides | Generated at build; audit S28 PASS |
-| `/sitemap.xml` | All 27 canonical URLs; guides use their real `updated` date | Audit S5–S9 PASS |
+| `/llms-full.txt` | Full text of every service (scope, definition, FAQs, comparison tables), general FAQs and all 8 guides | Generated at build; audit S28 PASS |
+| `/sitemap.xml` | All 33 canonical URLs; guides use their real `updated` date | Audit S5–S9 PASS |
 
 Both llms files are written from the same data as the pages, so they cannot drift out of date. AI systems are not required to read them.
 
@@ -45,6 +45,10 @@ Both llms files are written from the same data as the pages, so they cannot drif
 | PerplexityBot | Perplexity | Perplexity search index | Yes |
 
 **Business decision for you:** search-type crawlers (Googlebot, Bingbot, OAI-SearchBot, PerplexityBot, Claude-SearchBot) should stay allowed for visibility. Training crawlers (GPTBot, ClaudeBot, Google-Extended, CCBot) can be blocked without affecting Google rankings. Blocking them may reduce how well future AI models know PrimpTech; allowing them means public website text may be used for training. The current setting allows all, which suits a company that wants maximum discoverability. To block training only, add per-agent `Disallow: /` groups in `vite.config.ts` (robots.txt section).
+
+## Authoritative content (phase 3)
+
+Six new guides (8 in total) cover the informational questions around each service cluster, each with a direct answer first, a published date, Article + FAQPage markup and links to the related services. Where a guide states an outside fact it cites the primary source inline and in a Sources list: Google Search Central (SEO basics), web.dev (Core Web Vitals thresholds), W3C (WCAG 2.2), OWASP (Top 10 and Top 10 for LLM applications) and MeitY (Digital Personal Data Protection Act, 2023). The audit's S29 check confirms that every cited link resolves. The guides contain no prices, statistics, client names or results.
 
 ## Credibility rules kept
 

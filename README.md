@@ -56,5 +56,6 @@ Figures in the "How we work" section are counts of what is listed on the page. D
 - `npm run seo:audit:live`: audits https://www.primptech.com after a deploy.
 - `npx tsx scripts/cwv-lab.ts <url>`: lab Core Web Vitals (mobile throttling) with the local Chrome.
 - New share images: `npx tsx scripts/og-routes.ts > og.json && python3 scripts/generate-og-images.py og.json` (only pages without an image).
+- New or replaced photos in `public/assets/`: `python3 scripts/generate-webp.py` (creates the WebP versions and `src/site/webp-manifest.ts`; photos without WebP still work as JPEG).
 
 Reports and setup guides are in `seo-reports/` (start with `SEO_FINAL_REPORT.md` and `REMAINING_ACTIONS.md`).

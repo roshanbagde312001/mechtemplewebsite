@@ -7,7 +7,7 @@ import {
 import { Link } from '../router';
 import { Pill, pad } from '../ui';
 import { Block, CtaBand, PageHero } from './Layout';
-import { Media, VideoBand } from './media';
+import { Img, Media, VideoBand } from './media';
 import { NotFoundPage } from './LegalPages';
 import { articlesForService } from '../resources';
 
@@ -32,7 +32,7 @@ export function ServicesPage() {
         <ul className="cap-grid">
           {CAPABILITIES.map((cap, i) => (
             <li key={cap.title} className="cap-card glass" data-rv style={{ '--d': `${(i % 4) * 60}ms` } as React.CSSProperties}>
-              <img src={cap.image} alt={altFor(cap.image)} loading="lazy" />
+              <Img src={cap.image} alt={altFor(cap.image)} sizes="(max-width: 760px) 100vw, 33vw" loading="lazy" />
               <div>
                 <small>{pad(i + 1)}</small>
                 <h3>{cap.title}</h3>
@@ -239,7 +239,7 @@ function SolutionCard({ index }: { index: number }) {
   return (
     <article className="sol-card glass" id={`solution-${index + 1}`} data-rv style={{ '--d': `${(index % 3) * 70}ms` } as React.CSSProperties}>
       <div className="sol-card__media">
-        <img src={SOLUTION_IMAGES[index]} alt={altFor(SOLUTION_IMAGES[index])} loading="lazy" decoding="async" />
+        <Img src={SOLUTION_IMAGES[index]} alt={altFor(SOLUTION_IMAGES[index])} loading="lazy" decoding="async" />
         <span className="sol-card__num">{pad(index + 1)}</span>
       </div>
       <div className="sol-card__body">
@@ -350,7 +350,7 @@ export function IndustriesPage() {
         <ul className="grid industries-grid">
           {INDUSTRIES.map((name, i) => {
             const Icon = INDUSTRY_ICONS[i];
-            return <li key={name} data-rv style={{ '--d': `${(i % 3) * 50}ms` } as React.CSSProperties}><img className="grid__photo" src={INDUSTRY_PHOTOS[i]} alt={altFor(INDUSTRY_PHOTOS[i])} loading="lazy" /><Icon size={26} strokeWidth={1.4} /><span>{name}</span></li>;
+            return <li key={name} data-rv style={{ '--d': `${(i % 3) * 50}ms` } as React.CSSProperties}><Img className="grid__photo" src={INDUSTRY_PHOTOS[i]} alt={altFor(INDUSTRY_PHOTOS[i])} sizes="(max-width: 760px) 50vw, 33vw" loading="lazy" /><Icon size={26} strokeWidth={1.4} /><span>{name}</span></li>;
           })}
         </ul>
       </Block>
