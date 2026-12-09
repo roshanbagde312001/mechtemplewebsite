@@ -1,6 +1,6 @@
 # SEO Validation Report
 
-Every check on every page, with the evidence it was decided on. Audited `http://localhost:4173` at 2026-11-29T05:03:07.877Z.
+Every check on every page, with the evidence it was decided on. Audited `http://localhost:4173` at 2026-11-29T05:10:48.248Z.
 
 ## Check matrix
 

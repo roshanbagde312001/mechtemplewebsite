@@ -8,7 +8,7 @@ import { execSync } from 'node:child_process';
 import {
   BRAND, COMMITMENTS, COMPANY, FOUNDER, INDUSTRIES, LIFECYCLE, MARKETS, MEDIUM_DESCRIPTION, PROJECTS, QUESTIONS, SERVICES, SERVICE_SEO, SHORT_DESCRIPTION, SOLUTIONS, serviceSlug,
 } from './src/site/content';
-import { BRAND_ALIASES, NOT_FOUND, ROUTES, SITE_URL, absolute, renderHead } from './src/site/seo';
+import { BRAND_ALIASES, NOT_FOUND, ROUTES, SITE_URL, absolute, isIndexable, renderHead, type RouteMeta } from './src/site/seo';
 import { ARTICLES, plainText } from './src/site/resources';
 
 /**
@@ -26,6 +26,35 @@ function lastContentChange(root: string) {
   } catch { /* not a git checkout (e.g. some CI caches) */ }
   return new Date().toISOString().slice(0, 10);
 }
+/**
+ * sitemap.xml: every indexable route in ROUTES (the same list that is prerendered), as its absolute canonical URL.
+ * Noindex routes and the 404 page are excluded by isIndexable(); redirects are never in ROUTES (they live in
+ * vercel.json). The build fails instead of writing a sitemap with duplicate, non-canonical or malformed entries.
+ */
+function sitemapXml(routes: RouteMeta[], fallbackLastmod: string) {
+  const entries = routes.filter(isIndexable);
+  const problems: string[] = [];
+  if (!/^https:\/\/www\.[a-z0-9.-]+$/.test(SITE_URL)) problems.push(`SITE_URL must be the https://www origin, got ${SITE_URL}`);
+  if (entries.length > 50000) problems.push(`${entries.length} URLs: over the 50,000 limit of one sitemap; switch to a sitemap index`);
+  const seen = new Set<string>();
+  for (const route of entries) {
+    // Lowercase, hyphenated segments, no trailing slash (vercel.json trailingSlash: false), no query or fragment.
+    if (!/^\/([a-z0-9]+(-[a-z0-9]+)*(\/[a-z0-9]+(-[a-z0-9]+)*)*)?$/.test(route.path)) problems.push(`non-canonical path "${route.path}"`);
+    if (seen.has(route.path)) problems.push(`duplicate path "${route.path}"`);
+    seen.add(route.path);
+    if (route.lastmod && !/^\d{4}-\d{2}-\d{2}$/.test(route.lastmod)) problems.push(`bad lastmod "${route.lastmod}" on ${route.path}`);
+  }
+  if (problems.length) throw new Error(`sitemap.xml not written:\n- ${problems.join('\n- ')}`);
+  const xml = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...entries.map((route) => `  <url><loc>${xml(absolute(route.path))}</loc><lastmod>${route.lastmod ?? fallbackLastmod}</lastmod><changefreq>${route.changefreq}</changefreq><priority>${route.priority.toFixed(1)}</priority></url>`),
+    '</urlset>',
+    '',
+  ].join('\n');
+}
+
 function seoPages(): Plugin {
   let outDir = 'dist';
   let root = process.cwd();
@@ -82,9 +111,12 @@ function seoPages(): Plugin {
       });
       try {
         const { render } = await ssr.ssrLoadModule('/src/entry-server.tsx') as { render: (path: string) => Promise<string> };
+        // The 404 page's heading, to catch a route that would prerender as "not found" (a soft 404 in the sitemap).
+        const notFoundH1 = (await render(NOT_FOUND.path)).match(/<h1[\s\S]*?<\/h1>/)?.[0];
         for (const route of [...ROUTES, NOT_FOUND]) {
           const body = await render(route.path);
           if (!body.includes('<h1')) throw new Error(`Prerendered ${route.path} has no <h1>`);
+          if (route !== NOT_FOUND && notFoundH1 && body.includes(notFoundH1)) throw new Error(`Route ${route.path} renders the 404 page; fix its slug or remove it from ROUTES`);
           const assets = route.path === '/' ? chunkAssets.home : chunkAssets.inner;
           const links = [...assets.css.map((file) => `<link rel="stylesheet" href="/${file}" />`), ...assets.js.map((file) => `<link rel="modulepreload" href="/${file}" />`)].join('\n    ');
           // After Vite's own entry CSS (end of <head>) so pages.css keeps overriding index.css exactly as before.
@@ -96,14 +128,7 @@ function seoPages(): Plugin {
         await ssr.close();
       }
 
-      const lastmod = lastContentChange(root);
-      write(path.join(outDir, 'sitemap.xml'), [
-        '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-        ...ROUTES.map((route) => `  <url><loc>${absolute(route.path)}</loc><lastmod>${route.lastmod ?? lastmod}</lastmod><changefreq>${route.changefreq}</changefreq><priority>${route.priority.toFixed(1)}</priority></url>`),
-        '</urlset>',
-        '',
-      ].join('\n'));
+      write(path.join(outDir, 'sitemap.xml'), sitemapXml(ROUTES, lastContentChange(root)));
 
       // robots.txt: everything public is crawlable, including by AI search crawlers (no bot-specific blocks). /api/ only
       // exists on the Node server (server.ts) and has nothing to index. Disallow does not remove URLs from an index.

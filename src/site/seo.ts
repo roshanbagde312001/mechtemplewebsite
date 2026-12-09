@@ -35,6 +35,8 @@ export type RouteMeta = {
   index?: number;
   changefreq: 'weekly' | 'monthly' | 'yearly';
   priority: number;
+  /** true: page stays reachable but gets `noindex` and is left out of sitemap.xml (see isIndexable). */
+  noindex?: boolean;
 };
 
 export const absolute = (path: string) => (path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`);
@@ -270,6 +272,9 @@ const escapeHtml = (text: string) => text.replace(/&/g, '&amp;').replace(/"/g, '
 const ROBOTS_INDEX = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 const ROBOTS_NOINDEX = 'noindex, follow';
 
+/** The one rule for search indexing: decides the robots meta tag (build and browser) and sitemap.xml membership. */
+export const isIndexable = (route: RouteMeta) => route !== NOT_FOUND && !route.noindex;
+
 /** Route-specific <head> markup written into each static HTML file at build time (see vite.config.ts). */
 export function renderHead(route: RouteMeta) {
   const isMissing = route === NOT_FOUND;
@@ -281,7 +286,7 @@ export function renderHead(route: RouteMeta) {
   return [
     `<title>${title}</title>`,
     `<meta name="description" content="${description}" />`,
-    `<meta name="robots" content="${isMissing ? ROBOTS_NOINDEX : ROBOTS_INDEX}" />`,
+    `<meta name="robots" content="${isIndexable(route) ? ROBOTS_INDEX : ROBOTS_NOINDEX}" />`,
     isMissing ? '' : `<link rel="canonical" href="${url}" />`,
     `<meta property="og:title" content="${title}" />`,
     `<meta property="og:description" content="${description}" />`,
@@ -311,7 +316,7 @@ export function applyHead(path: string) {
     set(`meta[${key}="${name}"]`, () => { const m = document.createElement('meta'); m.setAttribute(key, name); return m; }, 'content', value);
   const imageAlt = `${route.heading} | ${BRAND}`;
   meta('name', 'description', route.description);
-  meta('name', 'robots', isMissing ? ROBOTS_NOINDEX : ROBOTS_INDEX);
+  meta('name', 'robots', isIndexable(route) ? ROBOTS_INDEX : ROBOTS_NOINDEX);
   if (isMissing) {
     document.head.querySelector('link[rel="canonical"]')?.remove();
     document.head.querySelector('meta[property="og:url"]')?.remove();

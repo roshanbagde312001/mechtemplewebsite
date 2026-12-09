@@ -2,7 +2,7 @@
 
 - Audited: `http://localhost:4173` (canonical origin `https://www.primptech.com`)
 - Mode: local build (domain/redirect checks NOT VERIFIED)
-- Run at: 2026-11-29T05:03:07.877Z
+- Run at: 2026-11-29T05:10:48.248Z
 - Pages crawled: 33 (sitemap lists 33)
 
 ## Score
