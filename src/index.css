@@ -12,6 +12,7 @@ picture { display: contents; }
   /* Change the brand accent here, and ACCENT in src/site/stage.ts for the 3D lighting. */
   --accent: #ff0033;
   --accent-rgb: 255, 0, 51;
+  --accent-solid: #eb002e; /* button fill: white text on it meets WCAG AA (4.6:1); #ff0033 is 4.0:1 */
   --glass-bg: rgba(255, 255, 255, 0.045);
   --glass-bg-strong: rgba(18, 6, 6, 0.55);
   --glass-border: rgba(255, 255, 255, 0.12);
@@ -92,7 +93,7 @@ main { position: relative; z-index: 2; }
 .pill:hover .pill__roll > span, .pill:focus-visible .pill__roll > span { transform: translateY(-100%); }
 .pill__icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; transition: transform 0.5s var(--expo); }
 .pill:hover .pill__icon { transform: rotate(45deg); }
-.pill--solid { background: var(--accent); color: #fff; box-shadow: 0 0 32px rgba(var(--accent-rgb), 0.45); }
+.pill--solid { background: var(--accent-solid); color: #fff; box-shadow: 0 0 32px rgba(var(--accent-rgb), 0.45); }
 .pill--solid:hover { box-shadow: 0 0 54px rgba(var(--accent-rgb), 0.8); }
 .pill--solid .pill__icon { background: rgba(255, 255, 255, 0.2); }
 .pill--light { background: #fff; color: #000; height: 38px; padding-left: 16px; font-size: 0.78rem; }
@@ -218,7 +219,7 @@ main { position: relative; z-index: 2; }
 .services__left .t-h2 { margin: 12px 0 clamp(16px, 3.6vh, 38px); }
 .services__rows li { border-top: 1px solid var(--line); }
 .services__rows li:last-child { border-bottom: 1px solid var(--line); }
-.services__rows button { display: flex; align-items: center; gap: 18px; width: 100%; padding: clamp(7px, 1.4vh, 15px) 0; color: var(--faint); font-family: var(--display); font-size: clamp(1rem, 1.55vw, 1.4rem); font-weight: 600; letter-spacing: -0.03em; transition: color 0.4s, padding 0.6s var(--expo); }
+.services__rows button { display: flex; align-items: center; gap: 18px; width: 100%; padding: clamp(7px, 1.4vh, 15px) 0; color: rgba(255, 255, 255, 0.52); /* inactive rows: AA contrast on the dark stage; active row is #fff */ font-family: var(--display); font-size: clamp(1rem, 1.55vw, 1.4rem); font-weight: 600; letter-spacing: -0.03em; transition: color 0.4s, padding 0.6s var(--expo); }
 .services__rows small { width: 22px; font-family: var(--body); font-size: 0.64rem; font-weight: 400; letter-spacing: 0.08em; opacity: 0; transition: opacity 0.4s; }
 .services__rows span { flex: 1; }
 .services__rows svg { opacity: 0.35; transition: transform 0.5s var(--expo), opacity 0.3s; }
@@ -390,7 +391,7 @@ main { position: relative; z-index: 2; }
 .browser__bar i:first-child { background: var(--accent); }
 .browser__bar span { margin-left: 8px; color: var(--muted); font-size: 0.72rem; }
 .browser__body { display: flex; flex: 1; flex-direction: column; gap: 10px; overflow-y: auto; padding: 22px; scrollbar-width: none; }
-.browser__logo { display: grid; place-items: center; width: 50px; height: 50px; margin: 8px auto 0; flex: none; border-radius: 14px; background: var(--accent); font-family: var(--display); font-weight: 800; letter-spacing: -0.05em; box-shadow: 0 0 34px rgba(var(--accent-rgb), 0.6); }
+.browser__logo { display: grid; place-items: center; width: 50px; height: 50px; margin: 8px auto 0; flex: none; border-radius: 14px; background: var(--accent-solid); font-family: var(--display); font-weight: 800; letter-spacing: -0.05em; box-shadow: 0 0 34px rgba(var(--accent-rgb), 0.6); }
 .browser__hello { margin: 8px auto 14px; max-width: 26ch; font-family: var(--display); font-size: 1.14rem; font-weight: 600; letter-spacing: -0.025em; line-height: 1.14; text-align: center; }
 .chat { align-self: flex-start; max-width: 88%; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px 14px 14px 3px; background: rgba(255, 255, 255, 0.04); animation: fade-up-from 0.6s var(--expo); }
 .chat small { color: var(--accent); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; }

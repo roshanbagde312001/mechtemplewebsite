@@ -23,6 +23,8 @@
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Without JavaScript the reveal animations never run: show the prerendered content as-is and drop the preloader. -->
+    <noscript><style>.loader { display: none !important; } [data-rv], .rise__word, .hero__char, .hero__sub, .hero__cta, .hero__foot { opacity: 1 !important; transform: none !important; animation: none !important; } .media[data-rv], .video-band[data-rv] { clip-path: none !important; }</style></noscript>
   </head>
   <body>
     <div id="root"></div>

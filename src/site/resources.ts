@@ -24,7 +24,7 @@ export type Article = {
   /** One-paragraph direct answer shown first on the page and on cards. */
   summary: string;
   category: 'Guide' | 'Insight' | 'Case study';
-  /** Primary search query this article targets (one article per query, see SEO_KEYWORD_MAPPING.csv). */
+  /** Primary search query this article targets (one article per query, see KEYWORD_TO_URL_MAPPING.csv). */
   keyword: string;
   published: string;
   updated: string;

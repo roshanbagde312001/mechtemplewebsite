@@ -12,7 +12,10 @@
     "lint": "tsc --noEmit",
     "seo:test": "tsx scripts/seo-test.ts",
     "seo:audit": "tsx scripts/seo-audit.ts --base http://localhost:4173 --out seo-reports",
-    "seo:audit:live": "tsx scripts/seo-audit.ts --base https://www.primptech.com --live --out seo-reports/production"
+    "seo:audit:live": "tsx scripts/seo-audit.ts --base https://www.primptech.com --live --out seo-reports/production",
+    "test:e2e": "playwright test",
+    "test": "npm run lint && npm run seo:test && npm run test:e2e",
+    "indexnow": "tsx scripts/indexnow.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
@@ -28,6 +31,8 @@
     "vite": "^8.3.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
     "@types/express": "^4.17.21",
     "@types/node": "^22.14.0",
     "@types/react": "^19.3.0",

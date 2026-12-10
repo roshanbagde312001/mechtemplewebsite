@@ -67,6 +67,6 @@ All of these were fixed in phase 1 and verified live: **690 PASS, 0 FAIL** on 26
 
 ## Not available for this audit
 
-- Keyword volumes and difficulty: no keyword-research tool or Search Console data was available. `SEO_KEYWORD_MAPPING.csv` lists seed keywords and says so.
+- Keyword volumes and difficulty: no keyword-research tool or Search Console data was available. `KEYWORD_TO_URL_MAPPING.csv` lists seed keywords and says so.
 - Field Core Web Vitals (CrUX) and INP: need real-user data.
 - Lighthouse: running it needed downloading an npm package, which was not permitted here. A local Chrome DevTools-protocol script (`scripts/cwv-lab.ts`) was used instead.

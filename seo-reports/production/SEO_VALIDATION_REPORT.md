@@ -1,6 +1,6 @@
 # SEO Validation Report
 
-Every check on every page, with the evidence it was decided on. Audited `https://www.primptech.com` at 2026-11-29T05:10:53.717Z.
+Every check on every page, with the evidence it was decided on. Audited `https://www.primptech.com` at 2026-12-09T09:19:17.380Z.
 
 ## Check matrix
 
@@ -33,7 +33,7 @@ Every check on every page, with the evidence it was decided on. Audited `https:/
 | P22 | HTTPS only (no http:// resources or links) | 33 | 0 | 0 | 0 | 0 |
 | P23 | Served without redirect | 33 | 0 | 0 | 0 | 0 |
 | P24 | Not an orphan (linked from another page) | 33 | 0 | 0 | 0 | 0 |
-| P25 | Social image returns 200 on canonical origin (1200x630) | 29 | 4 | 0 | 0 | 0 |
+| P25 | Social image returns 200 on canonical origin (1200x630) | 33 | 0 | 0 | 0 | 0 |
 | P26 | <html lang> set | 33 | 0 | 0 | 0 | 0 |
 | P27 | Body content present without JavaScript (prerendered) | 33 | 0 | 0 | 0 | 0 |
 
@@ -1048,7 +1048,7 @@ Every check on every page, with the evidence it was decided on. Audited `https:/
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
 | P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
-| P25 | Social image returns 200 on canonical origin (1200x630) | FAIL | HTTP 0, size unknown, https://www.primptech.com/og/resources-ai-integration-in-business-applications.jpg |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-ai-integration-in-business-applications.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 6807 characters of text in served HTML |
 
@@ -1083,7 +1083,7 @@ Every check on every page, with the evidence it was decided on. Audited `https:/
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
 | P24 | Not an orphan (linked from another page) | PASS | 4 linking pages |
-| P25 | Social image returns 200 on canonical origin (1200x630) | FAIL | HTTP 0, size unknown, https://www.primptech.com/og/resources-how-to-choose-a-software-development-company.jpg |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-how-to-choose-a-software-development-company.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 6939 characters of text in served HTML |
 
@@ -1118,7 +1118,7 @@ Every check on every page, with the evidence it was decided on. Audited `https:/
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
 | P24 | Not an orphan (linked from another page) | PASS | 5 linking pages |
-| P25 | Social image returns 200 on canonical origin (1200x630) | FAIL | HTTP 0, size unknown, https://www.primptech.com/og/resources-custom-software-vs-off-the-shelf-software.jpg |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-custom-software-vs-off-the-shelf-software.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 7409 characters of text in served HTML |
 
@@ -1153,7 +1153,7 @@ Every check on every page, with the evidence it was decided on. Audited `https:/
 | P22 | HTTPS only (no http:// resources or links) | PASS | none |
 | P23 | Served without redirect | PASS | HTTP 200 |
 | P24 | Not an orphan (linked from another page) | PASS | 5 linking pages |
-| P25 | Social image returns 200 on canonical origin (1200x630) | FAIL | HTTP 0, size unknown, https://www.primptech.com/og/resources-how-to-automate-repetitive-business-processes.jpg |
+| P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/resources-how-to-automate-repetitive-business-processes.jpg |
 | P26 | <html lang> set | PASS | present |
 | P27 | Body content present without JavaScript (prerendered) | PASS | 7251 characters of text in served HTML |
 

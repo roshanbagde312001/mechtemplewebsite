@@ -4,9 +4,35 @@
 
 Lab measurements with `scripts/cwv-lab.ts`, which drives the local Google Chrome through the DevTools protocol with a mobile profile similar to Lighthouse's: 412×823 viewport, 4× CPU slowdown, ~1.6 Mbps download and 150 ms latency, cache disabled, median of 3 runs. Raw data: `cwv-lab-production-before.json` and `cwv-lab-local-after.json`.
 
-Lighthouse itself was not run: it would have needed downloading an npm package, which was not permitted in this session. **These are lab numbers, not field data.** Google ranks on field data (Chrome UX Report), which appears in Search Console once the site has enough traffic. **INP cannot be measured in the lab**; total blocking time (TBT) is shown as a proxy for main-thread responsiveness.
+Phases 2–3: Lighthouse was not run (downloading it was not permitted then); phase 4 adds Lighthouse 12 results. **These are lab numbers, not field data.** Google ranks on field data (Chrome UX Report), which appears in Search Console once the site has enough traffic. **INP cannot be measured in the lab**; total blocking time (TBT) is shown as a proxy for main-thread responsiveness.
 
 Thresholds (good): LCP ≤ 2.5 s, CLS ≤ 0.1, INP ≤ 200 ms.
+
+## Phase 4 (9 December 2026): production, after phase 3 went live
+
+**Lab, `scripts/cwv-lab.ts`** (same mobile profile, median of 3 runs, production). Raw data: `cwv-lab-production-2026-12-09.json`.
+
+| Page | LCP | CLS | TBT | FCP | TTFB | Transferred |
+| --- | --- | --- | --- | --- | --- | --- |
+| Home `/` | 1.75 s (good)* | 0 | **1.52 s** | 1.75 s | 343 ms | 775 KB |
+| `/services/website-development` | 1.46 s (good) | 0 | 0 | 1.36 s | 199 ms | 390 KB |
+| `/contact` | 1.50 s (good) | 0.001 | 0 | 1.21 s | 57 ms | 404 KB |
+| `/resources/ai-automation-for-small-businesses` | 1.34 s (good) | 0.002 | 0 | 1.21 s | 99 ms | 391 KB |
+
+\* On the home page the LCP element is the preloader counter (`span.loader__count`), so LCP measures when the preloader appears, not the hero. That is how Chrome (and therefore field data) counts it.
+
+**Lighthouse 12** (mobile preset, production, one run each; first time Lighthouse could be run):
+
+| Page | Performance | Accessibility | Best practices | SEO | LCP | TBT | Speed Index |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Home `/` | 65 | 95 | 100 | 100 | 2.5 s | 2.14 s | 4.7 s |
+| `/services/website-development` | 97 | 96 | 100 | 100 | 2.4 s | 0 ms | 1.7 s |
+
+The only accessibility failure in both was colour contrast, fixed in this phase (see `ACCESSIBILITY_REPORT.md`). Lighthouse on the **local build after the fix**: Accessibility, Best practices and SEO **100** on `/`, `/services/website-development` and `/contact`.
+
+**Reading the results:** inner pages are fast (Lighthouse 97, no blocking time). The home page's score is held down entirely by main-thread work from the Three.js scene, particles and scroll animation (Lighthouse: 7.4 s main-thread work, 1.6 s script evaluation at 4× CPU slowdown). LCP and CLS are fine; **INP is the metric at risk on the home page** on mid-range phones. No field data (CrUX) is available for this site yet: Search Console's Core Web Vitals report will show it once there is enough Chrome traffic. Do not read the lab numbers as field results.
+
+Not changed in this phase: the 3D experience is part of the brand and the brief requires preserving it. The options in "Recommended next steps" below reduce TBT without removing it.
 
 ## Phase 2 results (26 November 2026)
 

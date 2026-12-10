@@ -1,0 +1,86 @@
+{
+  "measuredAt": "2026-12-09T09:20:36.899Z",
+  "profile": "mobile, 4x CPU, 1.6 Mbps/150 ms",
+  "results": [
+    {
+      "url": "https://www.primptech.com/",
+      "runs": 3,
+      "lcpMs": 1748,
+      "cls": 0,
+      "fcpMs": 1748,
+      "ttfbMs": 343,
+      "tbtMs": 1518,
+      "lcpElement": "span.loader__count",
+      "transferKb": {
+        "Document": 18,
+        "Manifest": 1,
+        "Script": 303,
+        "Stylesheet": 12,
+        "Image": 314,
+        "Font": 110,
+        "Other": 16
+      },
+      "totalKb": 775
+    },
+    {
+      "url": "https://www.primptech.com/services/website-development",
+      "runs": 3,
+      "lcpMs": 1464,
+      "cls": 0,
+      "fcpMs": 1364,
+      "ttfbMs": 199,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 9,
+        "Manifest": 1,
+        "Stylesheet": 18,
+        "Script": 131,
+        "Image": 106,
+        "Font": 110,
+        "Other": 16
+      },
+      "totalKb": 390
+    },
+    {
+      "url": "https://www.primptech.com/contact",
+      "runs": 3,
+      "lcpMs": 1500,
+      "cls": 0.001,
+      "fcpMs": 1208,
+      "ttfbMs": 57,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 7,
+        "Manifest": 1,
+        "Stylesheet": 18,
+        "Script": 131,
+        "Font": 110,
+        "Image": 121,
+        "Other": 16
+      },
+      "totalKb": 404
+    },
+    {
+      "url": "https://www.primptech.com/resources/ai-automation-for-small-businesses",
+      "runs": 3,
+      "lcpMs": 1344,
+      "cls": 0.002,
+      "fcpMs": 1208,
+      "ttfbMs": 99,
+      "tbtMs": 0,
+      "lcpElement": "img",
+      "transferKb": {
+        "Document": 8,
+        "Manifest": 1,
+        "Stylesheet": 18,
+        "Script": 131,
+        "Image": 106,
+        "Font": 110,
+        "Other": 16
+      },
+      "totalKb": 391
+    }
+  ]
+}

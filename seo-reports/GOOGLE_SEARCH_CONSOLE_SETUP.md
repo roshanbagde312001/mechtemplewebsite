@@ -29,7 +29,7 @@ Inspect and **Request indexing** for the new and changed pages first:
 | Report | What to look for |
 | --- | --- |
 | Pages (Indexing) | All 27 sitemap URLs indexed. "Page with redirect" should only list apex/http/trailing-slash variants. Investigate any "Crawled – currently not indexed". |
-| Performance → Search results | Queries: which keywords from `SEO_KEYWORD_MAPPING.csv` get impressions, and which page ranks for them (if two pages rank for one keyword, merge or differentiate them). Pages: clicks and CTR per page; low CTR with high impressions means the title or description needs work. Countries: India vs the secondary markets. Devices: mobile vs desktop. |
+| Performance → Search results | Queries: which keywords from `KEYWORD_TO_URL_MAPPING.csv` get impressions, and which page ranks for them (if two pages rank for one keyword, merge or differentiate them). Pages: clicks and CTR per page; low CTR with high impressions means the title or description needs work. Countries: India vs the secondary markets. Devices: mobile vs desktop. |
 | Core Web Vitals | Field LCP, INP and CLS once there is enough traffic. INP on the home page is the main risk (see `CORE_WEB_VITALS_REPORT.md`). |
 | Enhancements | Breadcrumbs and FAQ markup errors (should be zero). |
 | Links | Internal links: every page should have inbound links; external links show who links to PrimpTech. |

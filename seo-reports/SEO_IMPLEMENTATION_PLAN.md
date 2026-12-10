@@ -15,7 +15,7 @@ One source of truth per concern, so every new page is SEO-complete by default:
 | Measurement | `src/site/analytics.ts` | GA4 page views and conversion events, only when `VITE_GA_MEASUREMENT_ID` is set |
 | Regression tests | `scripts/seo-audit.ts`, `scripts/seo-test.ts`, `scripts/cwv-lab.ts` | Audit reports, internal-link report, lab Core Web Vitals |
 
-URL policy: `https://www.primptech.com`, lowercase, hyphenated, no trailing slash, no query strings in canonicals. One URL per primary keyword (see `SEO_KEYWORD_MAPPING.csv`).
+URL policy: `https://www.primptech.com`, lowercase, hyphenated, no trailing slash, no query strings in canonicals. One URL per primary keyword (see `KEYWORD_TO_URL_MAPPING.csv`).
 
 Entity graph (JSON-LD `@id`s): `Organization` (`/#organization`) → publishes `WebSite` (`/#website`) → contains each `WebPage` (`<url>#webpage`) → whose main entity is a `Service` (`#service`), `Article` (`#article`) or the Organization (About). `Person` (`/about#founder`) works for the Organization. `ProfessionalService` (`/#business`) carries the Nagpur address and map link. All link to each other by `@id`; no entity is duplicated.
 

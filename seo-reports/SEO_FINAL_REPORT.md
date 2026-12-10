@@ -1,5 +1,15 @@
 # SEO Final Report: primptech.com
 
+## Phase 4, 9 December 2026
+
+Branch `seo-phase-4`, rollback tag `seo-rollback-2026-12-09`. Brief: the 25-phase "complete search optimization" prompt. Start state (verified): phases 1–3 live, production audit 33 pages / 0 FAIL.
+
+Result (local build): `npm test` → type check PASS; SEO audit 33 pages, 980 PASS, 0 FAIL, 0 WARNING; Playwright 103 passed (plus 2 conversion tests passed on a test-ID build). Lighthouse accessibility/best practices/SEO 100 on the pages tested.
+
+Changes: content visible without JavaScript; WCAG AA button and text contrast; sitemap `lastmod` tied to content commits only; privacy text corrected (self-hosted fonts); Playwright + axe E2E suite (`npm run test:e2e`, `npm test`); IndexNow key and script; audit outputs renamed to the brief's report names plus `INTERNAL_LINKING_AUDIT.csv`; 17 new reports. Details: `SEO_IMPLEMENTATION_REPORT.md`; overview and quality gates: `MASTER_SEO_AUDIT.md`.
+
+Not done: deployment, Bing/GSC/GA4/Business Profile (accounts), CSP (needs a preview deploy), home-page TBT (design trade-off), new content (needs business input). See `REMAINING_ACTIONS.md`.
+
 ## Phase 3, 29 November 2026
 
 Rollback point: git tag `seo-rollback-2026-11-29` (commit `65f5b68`, the phase-2 code that is live now).
@@ -25,7 +35,7 @@ Rollback point: git tag `seo-rollback-2026-11-29` (commit `65f5b68`, the phase-2
 | --- | --- | --- | --- | --- | --- |
 | Only 2 of the 10 roadmap guides were published; informational queries around 5 clusters had no page | 6 new guides: AI automation for small businesses, SaaS application development explained, web application development process, business website checklist, AI integration in business applications, how to choose a software development company. Each starts with a direct answer and includes a comparison table or step list, FAQs, related services, and cited sources where it states outside facts | `src/site/resources.ts`, `public/og/resources-*.jpg` (6 share images) | Topical authority, AEO question coverage, GEO-citable content; routes, sitemap dates, Article/FAQPage schema, llms files and service-page links are all generated | Full audit on each page (titles 50–62 chars, descriptions ≤160, schema, links); visual check mobile + desktop | Tested locally |
 | Guide paragraphs could only link internally (external URLs went through the client router) | `[text](https://…)` renders as a normal external link | `src/site/pages/ResourcePages.tsx` | Inline source citations | S29 external links PASS | Tested locally |
-| SaaS guide keyword would collide with the SaaS service page | Guide targets "SaaS application development explained"; the service page keeps the commercial terms | `resources.ts`, `SEO_KEYWORD_MAPPING.csv` | No keyword cannibalisation | Mapping review | Implemented |
+| SaaS guide keyword would collide with the SaaS service page | Guide targets "SaaS application development explained"; the service page keeps the commercial terms | `resources.ts`, `KEYWORD_TO_URL_MAPPING.csv` | No keyword cannibalisation | Mapping review | Implemented |
 | Fonts loaded from Google: render-blocking third-party CSS and two extra connections | Self-hosted Archivo and Space Grotesk (same variable fonts, Latin + Latin Extended, including ₹), Latin files preloaded, cache header | `public/fonts/`, `src/index.css`, `index.html`, `vercel.json` | Faster first render; no visitor IPs sent to Google before consent | No `googleapis`/`gstatic` in build output; screenshots identical to production | Tested locally |
 | Photos served only as full-size JPEG | WebP for all 46 photos (30–65% smaller) + 800 px versions, via `<picture>` with JPEG fallback | `scripts/generate-webp.py`, `src/site/webp-manifest.ts`, `src/site/pages/media.tsx` (`<Img>`), `Layout.tsx`, `ServicePages.tsx`, `CompanyPages.tsx`, `Site.tsx`, `src/index.css` | LCP and mobile data use (Core Web Vitals) | Lab: contact LCP 2.64 → 1.63 s, home −270 KB; no hydration errors; parallax still works | Tested locally |
 
@@ -79,7 +89,7 @@ The 100% is technical compliance against the 30+ checks in `scripts/seo-audit.ts
 | Brand spelled 3 ways | "PrimpTech" everywhere visible; "Primptech"/"PRIMPTECH" only as schema alternateName; legacy "Korvantage" README title and comment removed | `content.ts`, `seo.ts`, `index.html`, `site.webmanifest`, `metadata.json`, `server.ts`, `README.md`, `CompanyPages.tsx`, `materials.ts` | One consistent entity name for Google and AI systems | Audit S27 (fails on any legacy name or mismatch) PASS | Tested locally |
 | Home title did not lead with the main commercial term | "PrimpTech \| Software Development, AI & Automation Company"; new description mentioning India and worldwide | `seo.ts` | Matches the "software development company" cluster | P3/P5 PASS | Tested locally |
 | No SaaS page; SaaS terms in the web-app title | New `/services/saas-application-development` (scope, definition, FAQs, comparison table, share image); web-app title narrowed to CRM/ERP/portals | `content.ts`, `seo.ts`, `public/og/` | Dedicated URL for the SaaS cluster, no cannibalisation | Full audit on the page PASS | Tested locally |
-| Titles lacked commercial-intent wording | "Website Development Company…", "AI Development Company…", "Business Process Automation & AI Workflow Services", "SaaS Application Development Company" | `content.ts` | Keyword-to-URL map in `SEO_KEYWORD_MAPPING.csv` | Unique titles 30–65 chars, P3/P4 PASS | Tested locally |
+| Titles lacked commercial-intent wording | "Website Development Company…", "AI Development Company…", "Business Process Automation & AI Workflow Services", "SaaS Application Development Company" | `content.ts` | Keyword-to-URL map in `KEYWORD_TO_URL_MAPPING.csv` | Unique titles 30–65 chars, P3/P4 PASS | Tested locally |
 | Brief questions unanswered | New FAQs: why a business needs a website, website cost, AI implementation steps, what BPA is, AI vs automation, web-app timeline, SaaS MVP | `content.ts` | Answer-engine coverage | FAQ markup matches visible text (P19) | Tested locally |
 | No comparison content | 6 comparison tables on service pages + 1 in a guide (semantic `<table>`) | `content.ts`, `ServicePages.tsx`, `pages.css` | Extractable "X vs Y" answers | Visual check desktop/mobile | Tested locally |
 | Service pages did not link to industries or guides | "Where this service is often used" industry links; guides listed with solutions and work | `ServicePages.tsx` | Entity relationships and internal linking | Internal link report: 0 orphans, max depth ≤ 3 | Tested locally |
@@ -91,7 +101,7 @@ The 100% is technical compliance against the 30+ checks in `scripts/seo-audit.ts
 | **CLS ~0.7 on inner pages** (regression from phase-1 prerendering) | Page-chunk CSS and modulepreloads written into each prerendered `<head>`, after the entry CSS | `vite.config.ts` | Core Web Vitals (CLS) | Lab CLS 0.001–0.004 (`cwv-lab-local-after.json`) | Tested locally |
 | 300 KB hero image on phones | 1200 px WebP via `srcset` | `Site.tsx`, `public/assets/hero/hero-circuit-1200.webp` | LCP and data use on mobile | Lab home transfer −289 KB vs production | Tested locally |
 | No analytics or conversion tracking | GA4 module, cookieless consent mode, page views + `generate_lead`, `cta_click`, `email_click`, `phone_click`, `whatsapp_click`, `map_click`; privacy policy text switches automatically | `analytics.ts`, `App.tsx`, `ContactPage.tsx`, `content.ts`, `seo.ts` | Measure organic enquiries | Build with test ID loads gtag; without ID loads nothing | Implemented; **External** (measurement ID) |
-| Audit coverage | New checks: entity consistency (S27), `llms-full.txt` (S28), external links (S29), Article requirements; new `INTERNAL_LINK_REPORT.md` (click depth, inbound links, anchors) | `scripts/seo-audit.ts` | Regression protection | Runs in `npm run seo:test` | Tested locally |
+| Audit coverage | New checks: entity consistency (S27), `llms-full.txt` (S28), external links (S29), Article requirements; new `INTERNAL_LINKING_REPORT.md` (click depth, inbound links, anchors) | `scripts/seo-audit.ts` | Regression protection | Runs in `npm run seo:test` | Tested locally |
 | No Core Web Vitals tooling | `scripts/cwv-lab.ts` (mobile throttling via local Chrome) | `scripts/cwv-lab.ts` | Repeatable performance checks | Used for this report | Tested locally |
 
 Phase-1 work (www canonicals, prerendering, heading spacing, `vercel.json` redirects and headers, service definitions and FAQs, schema graph, 404, address and map) is **verified in production**: 690 PASS, 0 FAIL on 26 November.
@@ -116,9 +126,9 @@ Phase-1 work (www canonicals, prerendering, heading spacing, `vercel.json` redir
 | --- | --- |
 | `SEO_INITIAL_AUDIT.md` | Findings with severity before each phase |
 | `SEO_IMPLEMENTATION_PLAN.md` | Architecture, stages, editorial roadmap |
-| `SEO_AUDIT_REPORT.md`, `SEO_VALIDATION_REPORT.md`, `SEO_PAGE_INVENTORY.csv`, `INTERNAL_LINK_REPORT.md` | Generated by the audit (local build) |
+| `SEO_AUDIT_REPORT.md`, `SEO_VALIDATION_REPORT.md`, `PAGE_LEVEL_SEO_AUDIT.csv`, `INTERNAL_LINKING_REPORT.md` | Generated by the audit (local build) |
 | `production/`, `baseline-production/` | Live audits: after phase 1, and the original baseline |
-| `SEO_KEYWORD_MAPPING.csv` | Keyword clusters → one URL each (seed keywords; volumes not measured) |
+| `KEYWORD_TO_URL_MAPPING.csv` | Keyword clusters → one URL each (seed keywords; volumes not measured) |
 | `AEO_IMPLEMENTATION_REPORT.md`, `GEO_IMPLEMENTATION_REPORT.md` | Answer and generative engine work, crawler policy |
 | `CORE_WEB_VITALS_REPORT.md` | Lab measurements and performance changes |
 | `STRUCTURED_DATA_REPORT.md` | Every schema entity and why others were not used |

@@ -18,10 +18,14 @@ import { ARTICLES, plainText } from './src/site/resources';
  * Route data comes from src/site/seo.ts.
  */
 
-/** Date of the last commit touching site content or code; the build date only if git is unavailable. */
+/**
+ * sitemap lastmod for pages without their own date: the last commit that changed page text or page code
+ * (src/site, excluding stylesheets). Style, image and font commits do not mark every page as changed.
+ * Articles use their own `updated` date. The build date is used only if git is unavailable.
+ */
 function lastContentChange(root: string) {
   try {
-    const iso = execSync('git log -1 --format=%cI -- src public index.html', { cwd: root, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+    const iso = execSync("git log -1 --format=%cI -- src/site ':(exclude)*.css' ':(exclude)src/site/webp-manifest.json'", { cwd: root, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
     if (iso) return iso.slice(0, 10);
   } catch { /* not a git checkout (e.g. some CI caches) */ }
   return new Date().toISOString().slice(0, 10);

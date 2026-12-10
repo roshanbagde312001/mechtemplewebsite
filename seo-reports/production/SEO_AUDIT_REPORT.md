@@ -2,17 +2,17 @@
 
 - Audited: `https://www.primptech.com`
 - Mode: live production (domain and redirect checks included)
-- Run at: 2026-11-29T05:10:53.717Z
+- Run at: 2026-12-09T09:19:17.380Z
 - Pages crawled: 33 (sitemap lists 33)
 
 ## Score
 
-**Technical SEO checks passed: 979 of 983 applicable (99.6%).**
+**Technical SEO checks passed: 983 of 983 applicable (100.0%).**
 
 | Status | Count |
 | --- | --- |
-| PASS | 979 |
-| FAIL | 4 |
+| PASS | 983 |
+| FAIL | 0 |
 | WARNING | 1 |
 | NOT APPLICABLE | 2 |
 | NOT VERIFIED | 33 |
@@ -58,10 +58,6 @@ The score is the share of applicable PASS/FAIL checks that passed. WARNING, NOT 
 | Page | ID | Check | Status | Evidence |
 | --- | --- | --- | --- | --- |
 | (site) | S23 | http://primptech.com/ redirects to https://www.primptech.com/ | WARNING | 308 https://primptech.com/ -> 308 https://www.primptech.com/ (2-hop chain) |
-| https://www.primptech.com/resources/ai-integration-in-business-applications | P25 | Social image returns 200 on canonical origin (1200x630) | FAIL | HTTP 0, size unknown, https://www.primptech.com/og/resources-ai-integration-in-business-applications.jpg |
-| https://www.primptech.com/resources/how-to-choose-a-software-development-company | P25 | Social image returns 200 on canonical origin (1200x630) | FAIL | HTTP 0, size unknown, https://www.primptech.com/og/resources-how-to-choose-a-software-development-company.jpg |
-| https://www.primptech.com/resources/custom-software-vs-off-the-shelf-software | P25 | Social image returns 200 on canonical origin (1200x630) | FAIL | HTTP 0, size unknown, https://www.primptech.com/og/resources-custom-software-vs-off-the-shelf-software.jpg |
-| https://www.primptech.com/resources/how-to-automate-repetitive-business-processes | P25 | Social image returns 200 on canonical origin (1200x630) | FAIL | HTTP 0, size unknown, https://www.primptech.com/og/resources-how-to-automate-repetitive-business-processes.jpg |
 
 ## Per-page summary
 
@@ -95,8 +91,8 @@ The score is the share of applicable PASS/FAIL checks that passed. WARNING, NOT 
 | https://www.primptech.com/resources/saas-application-development-explained | 29 | 0 | 0 | SaaS Application Development Explained \| PrimpTech |
 | https://www.primptech.com/resources/web-application-development-process | 29 | 0 | 0 | Web Application Development Process: 7 Stages \| PrimpTech |
 | https://www.primptech.com/resources/business-website-development-checklist | 29 | 0 | 0 | Business Website Development Checklist \| PrimpTech |
-| https://www.primptech.com/resources/ai-integration-in-business-applications | 28 | 1 | 0 | AI Integration in Business Applications \| PrimpTech |
-| https://www.primptech.com/resources/how-to-choose-a-software-development-company | 28 | 1 | 0 | How to Choose a Software Development Company \| PrimpTech |
-| https://www.primptech.com/resources/custom-software-vs-off-the-shelf-software | 28 | 1 | 0 | Custom Software vs Off-the-Shelf Software \| PrimpTech |
-| https://www.primptech.com/resources/how-to-automate-repetitive-business-processes | 28 | 1 | 0 | How to Automate Repetitive Business Processes \| PrimpTech |
+| https://www.primptech.com/resources/ai-integration-in-business-applications | 29 | 0 | 0 | AI Integration in Business Applications \| PrimpTech |
+| https://www.primptech.com/resources/how-to-choose-a-software-development-company | 29 | 0 | 0 | How to Choose a Software Development Company \| PrimpTech |
+| https://www.primptech.com/resources/custom-software-vs-off-the-shelf-software | 29 | 0 | 0 | Custom Software vs Off-the-Shelf Software \| PrimpTech |
+| https://www.primptech.com/resources/how-to-automate-repetitive-business-processes | 29 | 0 | 0 | How to Automate Repetitive Business Processes \| PrimpTech |
 | https://www.primptech.com/terms | 29 | 0 | 0 | Terms of Use for the Website \| PrimpTech |

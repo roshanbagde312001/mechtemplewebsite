@@ -1,6 +1,6 @@
 # SEO Validation Report
 
-Every check on every page, with the evidence it was decided on. Audited `http://localhost:4173` at 2026-11-29T05:10:48.248Z.
+Every check on every page, with the evidence it was decided on. Audited `http://localhost:4173` at 2026-12-09T09:26:12.612Z.
 
 ## Check matrix
 
@@ -840,7 +840,7 @@ Every check on every page, with the evidence it was decided on. Audited `http://
 | P24 | Not an orphan (linked from another page) | PASS | 32 linking pages |
 | P25 | Social image returns 200 on canonical origin (1200x630) | PASS | HTTP 200, 1200x630, https://www.primptech.com/og/home.jpg |
 | P26 | <html lang> set | PASS | present |
-| P27 | Body content present without JavaScript (prerendered) | PASS | 3004 characters of text in served HTML |
+| P27 | Body content present without JavaScript (prerendered) | PASS | 2931 characters of text in served HTML |
 
 ## https://www.primptech.com/resources
 

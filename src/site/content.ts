@@ -463,7 +463,7 @@ export const PRIVACY = [
     'Like most websites, our hosting provider may record standard technical logs (for example IP address, browser type and the pages requested) to keep the site secure and working.',
   ] },
   { heading: 'Third-party services', body: [
-    'Fonts on this site are loaded from Google Fonts, so your browser connects to Google servers, which receive your IP address. Please see Google\'s privacy policy for how they handle that information.',
+    'The fonts on this site are served from our own website, so loading a page does not connect your browser to a font provider.',
     'The contact page shows our office location on an embedded Google Map. When that map loads, Google receives your IP address and may set its own cookies, under Google\'s privacy policy.',
   ] },
   { heading: 'How we use information', body: ['We use the information you send us to reply to your enquiry, prepare proposals, deliver agreed services and meet legal or accounting obligations. We do not sell your personal information.'] },
